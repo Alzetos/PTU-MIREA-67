@@ -1,0 +1,4 @@
+part_id;status;created_s;observed_until_s;cycle_s;machine1_s;machine2_s;machine3_s;conveyor_motion_s;human_motion_s;waiting_other_s;handling_s;unclassified_s;balance_error_s;error
+1;incomplete;0.100;134.000;133.900;59.400;13.600;0.000;3.500;13.300;4.100;40.000;0.000;0.000000;
+2;incomplete;50.000;134.000;84.000;41.400;0.000;0.000;2.400;2.800;27.400;10.000;0.000;0.000000;
+3;incomplete;100.100;134.000;33.900;0.000;0.000;0.000;2.400;0.000;31.500;0.000;0.000;0.000000;

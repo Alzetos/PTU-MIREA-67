@@ -1,0 +1,11 @@
+LR8 measurement version 2
+Simulation seconds: 28800.000
+Operation 2 machines: 4
+Operation 2 names: ['Process Machine - ProLathe #6', 'Process Machine - ProLathe #5', 'Process Machine - ProLathe #4', 'Process Machine - ProLathe']
+Cycle endpoint: arrival at Conveyor #2 (same as LR7).
+Machine times: residence, not pure processing.
+Resource busy_pct: raw BusyPercentage, not normalized pie slices.
+Conveyor #6 | ConveyorSpeed = 1000.0
+Conveyor #5 | ConveyorSpeed = 1000.0
+Conveyor | ConveyorSpeed = 1000.0
+Conveyor #2 | ConveyorSpeed = 1000.0

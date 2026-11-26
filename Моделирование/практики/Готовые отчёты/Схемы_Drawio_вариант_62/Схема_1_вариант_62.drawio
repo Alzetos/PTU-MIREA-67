@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io" version="26" type="device">
+  <diagram id="practice62_0" name="ПР5 Производственная линия">
+    <mxGraphModel dx="1800" dy="340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="340" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="background" value="" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;fillColor=#ffffff;strokeColor=none;locked=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1800" height="340" as="geometry"/>
+        </mxCell>
+        <mxCell id="post1" value="Пост 1&#10;t1 = 7,24 мин" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;rounded=0;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="110" width="275" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="post2" value="Пост 2&#10;t2 = 9,86 мин" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;rounded=0;fillColor=#eeeeee;" vertex="1" parent="1">
+          <mxGeometry x="490" y="110" width="275" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="post3" value="Пост 3&#10;t3 = 5,62 мин" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;rounded=0;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="950" y="110" width="275" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="post4" value="Пост 4&#10;t4 = 7,93 мин" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;rounded=0;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="110" width="275" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="buffer" value="B = 4" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;rounded=0;fillColor=#ffffff;fontSize=28;" vertex="1" parent="1">
+          <mxGeometry x="330" y="130" width="110" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="bottleneck" value="Узкое место" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=34;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="480" y="25" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="capacity" value="Cлинии = C2 = 6,0852 детали/ч" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=32;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="450" y="268" width="900" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="e0" value="" source="post1" target="buffer" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="" source="buffer" target="post2" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="" source="post2" target="post3" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="" source="post3" target="post4" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

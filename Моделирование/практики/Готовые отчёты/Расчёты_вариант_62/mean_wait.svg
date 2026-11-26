@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+<rect width="100%" height="100%" fill="white"/>
+<text x="480.0" y="35" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold">Среднее время ожидания</text>
+<line x1="105" y1="70" x2="105" y2="510" stroke="black"/>
+<line x1="105" y1="510" x2="915" y2="510" stroke="black"/>
+<line x1="105" y1="510.00" x2="915" y2="510.00" stroke="#dddddd"/>
+<text x="93" y="515.00" text-anchor="end" font-family="Arial" font-size="14">0.000</text>
+<line x1="105" y1="422.00" x2="915" y2="422.00" stroke="#dddddd"/>
+<text x="93" y="427.00" text-anchor="end" font-family="Arial" font-size="14">0.056</text>
+<line x1="105" y1="334.00" x2="915" y2="334.00" stroke="#dddddd"/>
+<text x="93" y="339.00" text-anchor="end" font-family="Arial" font-size="14">0.112</text>
+<line x1="105" y1="246.00" x2="915" y2="246.00" stroke="#dddddd"/>
+<text x="93" y="251.00" text-anchor="end" font-family="Arial" font-size="14">0.168</text>
+<line x1="105" y1="158.00" x2="915" y2="158.00" stroke="#dddddd"/>
+<text x="93" y="163.00" text-anchor="end" font-family="Arial" font-size="14">0.224</text>
+<line x1="105" y1="70.00" x2="915" y2="70.00" stroke="#dddddd"/>
+<text x="93" y="75.00" text-anchor="end" font-family="Arial" font-size="14">0.280</text>
+<line x1="105.00" y1="510" x2="105.00" y2="516" stroke="black"/>
+<text x="105.00" y="538" text-anchor="middle" font-family="Arial" font-size="15">2</text>
+<line x1="375.00" y1="510" x2="375.00" y2="516" stroke="black"/>
+<text x="375.00" y="538" text-anchor="middle" font-family="Arial" font-size="15">4</text>
+<line x1="645.00" y1="510" x2="645.00" y2="516" stroke="black"/>
+<text x="645.00" y="538" text-anchor="middle" font-family="Arial" font-size="15">6</text>
+<line x1="915.00" y1="510" x2="915.00" y2="516" stroke="black"/>
+<text x="915.00" y="538" text-anchor="middle" font-family="Arial" font-size="15">8</text>
+<line x1="105" y1="117.14" x2="915" y2="117.14" stroke="#555" stroke-dasharray="8 6"/>
+<text x="910" y="109.14" text-anchor="end" font-family="Arial" font-size="13">ограничение 0.25</text>
+<polyline points="105.00,438.66 375.00,330.71 645.00,278.98 915.00,197.49" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<circle cx="105.00" cy="438.66" r="5" fill="#1f77b4"/>
+<circle cx="375.00" cy="330.71" r="5" fill="#1f77b4"/>
+<circle cx="645.00" cy="278.98" r="5" fill="#1f77b4"/>
+<circle cx="915.00" cy="197.49" r="5" fill="#1f77b4"/>
+<line x1="125" y1="568" x2="155" y2="568" stroke="#1f77b4" stroke-width="3"/>
+<text x="163" y="573" font-family="Arial" font-size="15">c = 2</text>
+<polyline points="105.00,485.28 375.00,462.74 645.00,461.17 915.00,455.68" fill="none" stroke="#d62728" stroke-width="3"/>
+<circle cx="105.00" cy="485.28" r="5" fill="#d62728"/>
+<circle cx="375.00" cy="462.74" r="5" fill="#d62728"/>
+<circle cx="645.00" cy="461.17" r="5" fill="#d62728"/>
+<circle cx="915.00" cy="455.68" r="5" fill="#d62728"/>
+<line x1="270" y1="568" x2="300" y2="568" stroke="#d62728" stroke-width="3"/>
+<text x="308" y="573" font-family="Arial" font-size="15">c = 3</text>
+<polyline points="105.00,504.47 375.00,498.57 645.00,497.50 915.00,502.17" fill="none" stroke="#2ca02c" stroke-width="3"/>
+<circle cx="105.00" cy="504.47" r="5" fill="#2ca02c"/>
+<circle cx="375.00" cy="498.57" r="5" fill="#2ca02c"/>
+<circle cx="645.00" cy="497.50" r="5" fill="#2ca02c"/>
+<circle cx="915.00" cy="502.17" r="5" fill="#2ca02c"/>
+<line x1="415" y1="568" x2="445" y2="568" stroke="#2ca02c" stroke-width="3"/>
+<text x="453" y="573" font-family="Arial" font-size="15">c = 4</text>
+<text x="510.0" y="545" text-anchor="middle" font-family="Arial" font-size="17">Вместимость буфера B, деталей</text>
+<text x="25" y="290.0" text-anchor="middle" transform="rotate(-90 25 290.0)" font-family="Arial" font-size="17">Wq, ч</text>
+</svg>

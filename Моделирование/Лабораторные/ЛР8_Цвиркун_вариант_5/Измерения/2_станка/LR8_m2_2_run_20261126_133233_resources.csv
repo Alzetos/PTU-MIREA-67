@@ -1,0 +1,5 @@
+simulation_s;component;statistics;operation;busy_pct;idle_pct;blocked_pct;setup_pct;failed_pct;repair_pct;parts_entered;parts_exited
+28800.0;Process Machine - ProLathe #4;Statistics;2;35.881120965;39.2292662506;24.8896127844;0.0;0.0;0.0;116;116
+28800.0;Process Machine - ProLathe;Statistics;2;36.352631256;42.149555452;21.497813292;0.0;0.0;0.0;116;115
+28800.0;Process Machine - ProLathe #2;Statistics;3;11.4235185441;59.5763991789;29.000082277;0.0;0.0;0.0;230;229
+28800.0;Process Machine - ProLathe #3;Statistics;1;17.9379721123;44.7846687671;37.2773591206;0.0;0.0;0.0;233;232

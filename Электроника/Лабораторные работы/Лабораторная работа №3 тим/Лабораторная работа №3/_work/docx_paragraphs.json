@@ -1,0 +1,1099 @@
+[
+  {
+    "i": 0,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 1,
+    "style": "Normal",
+    "text": "ОТЧЁТ ПО",
+    "runs": [
+      {
+        "t": "ОТЧЁТ ПО",
+        "b": true,
+        "i": null,
+        "size": 16.0,
+        "font": "Times New Roman Regular"
+      }
+    ]
+  },
+  {
+    "i": 2,
+    "style": "Normal",
+    "text": "ЛАБОРАТОРНОЙ РАБОТЕ №1",
+    "runs": [
+      {
+        "t": "ЛАБОРАТОРНОЙ РАБОТЕ №1",
+        "b": true,
+        "i": null,
+        "size": 16.0,
+        "font": "Times New Roman Regular"
+      }
+    ]
+  },
+  {
+    "i": 3,
+    "style": "Normal",
+    "text": "по дисциплине «Электроника систем автоматизации и управления»",
+    "runs": [
+      {
+        "t": "по дисциплине «",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman Regular"
+      },
+      {
+        "t": "Электроника систем автоматизации и управления",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman Regular"
+      },
+      {
+        "t": "»",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman Regular"
+      }
+    ]
+  },
+  {
+    "i": 4,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 5,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 6,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 7,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 8,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 9,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 10,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 11,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 12,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 13,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 14,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 15,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 16,
+    "style": "Normal",
+    "text": "Москва, 2026г.",
+    "runs": [
+      {
+        "t": "Москва, 202",
+        "b": null,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman Regular"
+      },
+      {
+        "t": "6",
+        "b": null,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman Regular"
+      },
+      {
+        "t": "г.",
+        "b": null,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman Regular"
+      }
+    ]
+  },
+  {
+    "i": 17,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 18,
+    "style": "Normal",
+    "text": "Задание №1: измерение входных токов. ",
+    "runs": [
+      {
+        "t": "Задание №1: измерение входных токов. ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 19,
+    "style": "Normal",
+    "text": "Для измерения входных токов соберем схему как на рисунке 1. Эта и последующие схемы выполнены в программе Micro-Cap 12.",
+    "runs": [
+      {
+        "t": "Для измерения входных токов соберем схему как на рисунке 1. Эта и последующие схемы выполнены в программе ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Micro",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "-",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Cap",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " 12.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 20,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 21,
+    "style": "Normal",
+    "text": "Рисунок 1 – схема для измерения входных токов ОУ",
+    "runs": [
+      {
+        "t": "Рисунок 1 – схема для измерения входных токов ОУ",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 22,
+    "style": "Normal",
+    "text": "\tКак видно, программа сразу подставила источники питания по 15В на входы Vc и Ve. ",
+    "runs": [
+      {
+        "t": "\tКак видно, программа сразу подставила источники питания по 15В на входы ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Vc",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "и ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Ve",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": ".",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 23,
+    "style": "Normal",
+    "text": "\tДля определения токов включим анализ Dynamic DC, результаты анализа представлены на рисунке 2.",
+    "runs": [
+      {
+        "t": "\tДля определения токов включим анализ ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Dynamic",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "DC",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": ", результаты анализа представлены на рисунке 2.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 24,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 25,
+    "style": "Normal",
+    "text": "Рисунок 2 – результаты Dynamic DC для задания №1",
+    "runs": [
+      {
+        "t": "Рисунок 2 – результаты Dynamic DC",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " для задания №1",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 26,
+    "style": "Normal",
+    "text": "\tВ результате показаны напряжения, которые присутствуют на схеме. Теперь рассчитаем силу тока на входах по закону Ома:",
+    "runs": [
+      {
+        "t": "\tВ результате показаны напряжения, которые присутствуют на схеме. Теперь рассчитаем силу тока на входах по закону Ома:",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 27,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 28,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 29,
+    "style": "Normal",
+    "text": "\tТогда сила среднего входного тока и разность сил тока будет равна:",
+    "runs": [
+      {
+        "t": "\t",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Тогда сила среднего входного тока и разность сил тока будет равна:",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 30,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 31,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 32,
+    "style": "Normal",
+    "text": "\tЗадание №2: измерение напряжения смещения.",
+    "runs": [
+      {
+        "t": "\t",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Задание №2: измерение напряжения смещения.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 33,
+    "style": "Normal",
+    "text": "\tДля измерения напряжения смещения воспользуемся схемой как на рисунке 3.",
+    "runs": [
+      {
+        "t": "\tДля измерения напряжения смещения воспользуемся схемой как на рисунке 3.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 34,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 35,
+    "style": "Normal",
+    "text": "Рисунок 3 – схема для измерения напряжения смещения",
+    "runs": [
+      {
+        "t": "Рисунок 3 – схема для измерения напряжения смещения",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 36,
+    "style": "Normal",
+    "text": "\tДля корректного измерения напряжения смещения используется именно схема с ООС (подача выходного напряжения на инвертирующий выход), так как схемы с ООС являются гораздо более стабильными, чем с ПОС, так как схемы с ПОС могут в большинстве случаев привести схему к режиму насыщения (выходной сигнал приблизительно равен напряжению питания). ",
+    "runs": [
+      {
+        "t": "\tДля корректного измерения напряжения смещения используется именно схема с ООС (подача выходного напряжения на инвертирующий выход), так как схемы с ООС являются гораздо более стабильными, чем с ПОС, так как схемы с ПОС могут в большинстве случаев привести схему к режиму насыщения (выходной сигнал приблизительно равен напряжению питания). ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 37,
+    "style": "Normal",
+    "text": "\tВоспользуемся Dynamic DC, как в прошлом опыте, получим результаты как на рисунке 4.",
+    "runs": [
+      {
+        "t": "\tВоспользуемся ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Dynamic",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "DC",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": ", ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "как в прошлом опыте, получим результаты как на рисунке 4.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 38,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 39,
+    "style": "Normal",
+    "text": "Рисунок 4 – результаты Dynamic DC для задания №2",
+    "runs": [
+      {
+        "t": "Рисунок 4 – результаты Dynamic DC для задания №2",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 40,
+    "style": "Normal",
+    "text": "\tКак видно по схеме, выходное напряжение идет на инвертирующий вход по цепи: , образуя обычный делитель напряжения. Так как",
+    "runs": [
+      {
+        "t": "\tКак видно по схеме, ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "выходное напряжение идет на инвертирующий вход по цепи: ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": ", ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "образуя обычный делитель напряжения. Так как",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 41,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 42,
+    "style": "Normal",
+    "text": "то напряжение смещения будет равно:",
+    "runs": [
+      {
+        "t": "то напряжение смещения будет равно:",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 43,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 44,
+    "style": "Normal",
+    "text": "\tЗадание №3: измерение входного и выходного сопротивлений",
+    "runs": [
+      {
+        "t": "\tЗадание №3: измерение входного и выходного сопротивлений",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 45,
+    "style": "Normal",
+    "text": "\tДля этого необходимо собрать схему как на рисунке 5.",
+    "runs": [
+      {
+        "t": "\tДля этого необходимо собрать схему как на рисунке 5.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 46,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 47,
+    "style": "Normal",
+    "text": "Рисунок 5 – схема для задания №3",
+    "runs": [
+      {
+        "t": "Рисунок 5 – схема для задания №3",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 48,
+    "style": "Normal",
+    "text": "\tВключим Dynamic DC с отображением токов и напряжений, получим результат как на рисунке 6.",
+    "runs": [
+      {
+        "t": "\tВключим ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Dynamic",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "DC",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "с отображением токов и напряжений, получим результат как на рисунке 6.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 49,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 50,
+    "style": "Normal",
+    "text": "Рисунок 6 – результат Dynamic DC для задания №3 (ключ на 1 позиции)",
+    "runs": [
+      {
+        "t": "Рисунок 6 – результат Dynamic DC для задания №3 (ключ на 1 позиции)",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 51,
+    "style": "Normal",
+    "text": "\tТеперь переключим ключ в позицию 2, получим результат как на рисунке 7.",
+    "runs": [
+      {
+        "t": "\tТеперь переключим ключ в позицию 2, получим результат как на рисунке 7.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 52,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 53,
+    "style": "Normal",
+    "text": "Рисунок 7 – результат Dynamic DC для задания №3 (ключ на 2 позиции)",
+    "runs": [
+      {
+        "t": "Рисунок 7 – результат Dynamic DC для задания №3 (ключ на 2 позиции)",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 54,
+    "style": "Normal",
+    "text": "\tТогда дифференциальное входное сопротивление будет равно:",
+    "runs": [
+      {
+        "t": "\tТогда дифференциальное входное сопротивление будет равно:",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 55,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 56,
+    "style": "Normal",
+    "text": "\tТеперь нам необходимо уменьшать значение сопротивления до тех пор, пока выходное сопротивление не станет равно ",
+    "runs": [
+      {
+        "t": "\t",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Теперь нам необходимо уменьшать значение сопротивления до тех пор, пока выходное сопротивление не станет равно ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 57,
+    "style": "Normal",
+    "text": "\tПолученное значение нагрузки  Оно будет приблизительно равно выходному сопротивлению ОУ.",
+    "runs": [
+      {
+        "t": "\tПолученное значение нагрузки ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": " Оно будет приблизительно равно выходному сопротивлению ОУ.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 58,
+    "style": "Normal",
+    "text": "\tЗадание №4: измерить время нарастания выходного напряжения ОУ.",
+    "runs": [
+      {
+        "t": "\tЗадание №4: измерить время нарастания выходного напряжения ОУ.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 59,
+    "style": "Normal",
+    "text": "\tДля этого построим схему как на рисунке 8.",
+    "runs": [
+      {
+        "t": "\tДля этого построим схему как на рисунке 8.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 60,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 61,
+    "style": "Normal",
+    "text": "Рисунок 8 – схема для измерения времени нарастания выходного напряжения ОУ",
+    "runs": [
+      {
+        "t": "Рисунок 8 – схема для измерения времени нарастания выходного напряжения ОУ",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 62,
+    "style": "Normal",
+    "text": "\tПостроим переходные характеристики через Transient, результат представлен на рисунке 9.",
+    "runs": [
+      {
+        "t": "\tПостроим переходные характеристики через ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Transient",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": ", ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "результат представлен на рисунке 9.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 63,
+    "style": "Normal",
+    "text": "",
+    "runs": [
+      {
+        "t": "",
+        "b": null,
+        "i": true,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 64,
+    "style": "Normal",
+    "text": "Рисунок 9 – переходная характеристика",
+    "runs": [
+      {
+        "t": "Рисунок 9 – переходная характеристика",
+        "b": true,
+        "i": null,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 65,
+    "style": "Normal",
+    "text": "\tТогда по ней скорость нарастания будет равна:",
+    "runs": [
+      {
+        "t": "\tТогда по ней скорость нарастания будет равна:",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 66,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  },
+  {
+    "i": 67,
+    "style": "Normal",
+    "text": "\tТеперь сравним все наши характеристики с паспортными характеристиками операционного усилителя LM741. Все результаты представлены в таблице 1.",
+    "runs": [
+      {
+        "t": "\t",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Теперь сравним все наши характеристики с паспортными характеристиками операционного усилителя ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "LM",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "741. ",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      },
+      {
+        "t": "Все результаты представлены в таблице 1.",
+        "b": null,
+        "i": null,
+        "size": 14.0,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 68,
+    "style": "Normal",
+    "text": "Таблица 1 – сравнение паспортных значений с фактическими значениями",
+    "runs": [
+      {
+        "t": "Таблица 1 – сравнение паспортных значений с фактическими значениями",
+        "b": null,
+        "i": true,
+        "size": null,
+        "font": "Times New Roman"
+      }
+    ]
+  },
+  {
+    "i": 69,
+    "style": "Normal",
+    "text": "",
+    "runs": []
+  }
+]

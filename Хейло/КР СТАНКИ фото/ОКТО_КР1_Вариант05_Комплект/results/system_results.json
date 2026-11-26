@@ -1,0 +1,63 @@
+{
+  "model": "ОКТО КР1 В05, проектная модель",
+  "tests_run": 42,
+  "tests_ok": true,
+  "failures": 0,
+  "errors": 0,
+  "cycle_seconds": 1.64,
+  "takt_seconds": 1.92,
+  "gross_continuous": 17560.9756097561,
+  "net_scenario": 15488.780487804881,
+  "minimum_availability": 0.8715986394557823,
+  "minimum_total_clamping_N": 200.0,
+  "minimum_jaw_N": 100.0,
+  "combined_case_minimum_jaw_N": 107.962,
+  "selected_jaw_N": 120,
+  "offset_limit_mm": 0.7468984304731658,
+  "integrated_area_mm2": 63.79396582195466,
+  "area_mm2": 70.8821842466197,
+  "q_nominal": 0.9330183436657283,
+  "q_interval_minimum": 0.9124715034203046,
+  "cassette_count": 44,
+  "wash_effective_seconds": 3.0999999999999996,
+  "contact_effective_seconds": 60.5,
+  "dry_effective_seconds": 3.0999999999999996,
+  "contact_required_seconds": 60.0,
+  "contact_slots_required": 37,
+  "cassette_away_seconds": 70.52,
+  "cooling_effective_seconds": 13.08,
+  "robot_paths_seconds": [
+    0.22739581808199028,
+    0.25368358438593125,
+    0.26250195776830243
+  ],
+  "robot_envelope_radius_mm": 439.0724809414742,
+  "smooth_trajectory_peaks": [
+    {
+      "velocity_m_s": 2.0165332256127098,
+      "acceleration_m_s2": 21.16950987028628,
+      "jerk_m_s3": 795.356896363257
+    },
+    {
+      "velocity_m_s": 2.4246455926588535,
+      "acceleration_m_s2": 25.280321402342995,
+      "jerk_m_s3": 928.2932699646857
+    },
+    {
+      "velocity_m_s": 2.1605713131564745,
+      "acceleration_m_s2": 24.301733269461288,
+      "jerk_m_s3": 978.2542001552446
+    },
+    {
+      "velocity_m_s": 2.4791009917644193,
+      "acceleration_m_s2": 24.973985431841832,
+      "jerk_m_s3": 882.504204633882
+    }
+  ],
+  "angular_gap_mm": 0.08290208723455238,
+  "cold_start_completed": 17550,
+  "cuts_before_shift_end": 17561,
+  "first_output_seconds": 18.04,
+  "sanitation_feasible": true,
+  "shuttle_time_seconds": 1.4666666666666666
+}

@@ -1,0 +1,293 @@
+<?xml version="1.0"?>
+<document version="24.6.0" create_version="24.6.0" revision="205" state="ready">
+	<descriptions>
+		<propertyDescription id="4" unique_name="marking" name="Обозначение" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="5" unique_name="name" name="Наименование" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="6" unique_name="count" name="Количество" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="9" unique_name="material" name="Материал" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="8" unique_name="mass" name="Масса" typeValue="double" maxValue="5E+12" minValue="0" natureId="V16F0ACEB123048408CFC1292992D9C44" unitId="VD53586643AE74C38A1BDF03D34991850" unitCoefficient="1" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="15" unique_name="position" name="Позиция" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="20" unique_name="SPCSection" name="Раздел спецификации" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="1" unique_name="format" name="Форматы листов документа" typeValue="string" comment="Форматы листов документа" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="7" unique_name="note" name="Примечание" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="10" unique_name="material.density" name="Плотность" typeValue="double" maxValue="1E+09" minValue="0" natureId="V19FC3778AF154EB79CAEFBF05ECA64BE" unitId="V0E6F6906E36F473797089A7D9DEC8E29" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="11" unique_name="author" name="Автор" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="12" unique_name="organization" name="Организация" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="13" unique_name="comment" name="Комментарий" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="14" unique_name="featureType" name="Тип объекта" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false">
+			<valueVariant id="0" value="Сборочная единица" />
+			<valueVariant id="1" value="Деталь" />
+			<valueVariant id="2" value="Стандартное изделие" />
+			<valueVariant id="3" value="Компонент из библиотеки" />
+			<valueVariant id="4" value="Тело" />
+			<valueVariant id="5" value="Деталь-заготовка" />
+			<valueVariant id="6" value="Вид" />
+			<valueVariant id="7" value="Вставка вида" />
+			<valueVariant id="8" value="Вставка фрагмента" />
+			<valueVariant id="9" value="Макроэлемент 2D" />
+			<valueVariant id="10" value="Чертёж" />
+			<valueVariant id="11" value="Фрагмент" />
+			<valueVariant id="12" value="Заготовка-стандартное изделие" />
+			<valueVariant id="13" value="" />
+			<valueVariant id="14" value="" />
+		</propertyDescription>
+		<propertyDescription id="16" unique_name="fullFileName" name="Полное имя файла" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="17" unique_name="fileName" name="Имя файла" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="18" unique_name="createTime" name="Создан" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="19" unique_name="modifiedTime" name="Последнее изменение" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="21" unique_name="stampAuthor" name="Разработал" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="22" unique_name="checkedBy" name="Проверил" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="23" unique_name="approvedBy" name="Утвердил" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="24" unique_name="mfgApprovedBy" name="Т. контр." typeValue="string" comment="Технологический контроль" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="25" unique_name="rateOfInspection" name="Н. контр." typeValue="string" comment="Нормоконтроль" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="26" unique_name="accuracyClass" name="Класс точности" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="true" variable="false" angular="false" />
+		<propertyDescription id="37" unique_name="specRoughSign" name="Знак неуказанной шероховатости" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false">
+			<valueVariant id="0" value="Шероховатость не задана" />
+			<valueVariant id="1" value="Способ обработки не устанавливается" />
+			<valueVariant id="2" value="С удалением слоя материала" />
+			<valueVariant id="3" value="Без удаления слоя материала" />
+			<valueVariant id="4" value="Способ обработки не устанавливается для части поверхностей" />
+			<valueVariant id="5" value="С удалением слоя материала для части поверхностей" />
+			<valueVariant id="6" value="Без удаления слоя материала для части поверхностей" />
+		</propertyDescription>
+		<propertyDescription id="38" unique_name="specRoughValue" name="Параметр неуказанной шероховатости" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="50" unique_name="notSected" name="Рассекать на разрезах" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false">
+			<valueVariant id="752" value="Да" />
+			<valueVariant id="753" value="Нет" />
+		</propertyDescription>
+		<propertyDescription id="2" unique_name="zone" name="Зона" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="55" unique_name="revisionLetter" name="Литера" typeValue="string" comment="Реквизит конструкторского документа на изделие, соответствующий стадии его разработки" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="56" unique_name="jobDescription" name="Характер работы" typeValue="string" comment="Характер работы, выполняемой лицом, подписывающим документ" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="57" unique_name="signer" name="Подписал" typeValue="string" comment="Фамилия лица, подписавшего документ" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="59" unique_name="productCode" name="Код продукции" typeValue="string" comment="Код продукции" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="60" unique_name="variantName" name="Вариант геометрического представления" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+		<propertyDescription id="61" unique_name="productName" name="Имя изделия" typeValue="string" natureId="V9838B815F57644818A63FC39DB304252" readOnly="false" variable="false" angular="false" />
+	</descriptions>
+	<dictionaries />
+	<product id="0a7b5fc0-ed48-450e-acbe-4ed5e12474c6" thisDocument="25d72dbc-5136-411c-9585-f29d2caf0309">
+		<groupInfObject id="74d85a38-e495-45f0-805d-c16baf1b7938" type="component" actual="true" nonGrouping="false" spUsed="allStyles" hide="false" layoutGeometry="false" source="ext_model" isAdditionNum="false" setMaterialName="false" prodCopy="false">
+			<ownerEmbodiment id="a11f8666-7ffe-4e5f-8948-7cc1f22408d8">
+				<property id="count" value="1" type="int" />
+			</ownerEmbodiment>
+			<instance id="6e57ad25-a58d-4ece-983f-f48469543d47" />
+			<property id="accuracyClass" value="c" type="string" />
+			<property id="author" fromSource="true" value="hara1" type="string" />
+			<property id="featureType" value="detail" type="string" />
+			<property id="fromExternalLibrary" value="false" type="bool" />
+			<property id="marking" fromSource="true" type="empty">
+				<property id="base" value="" type="string" />
+				<property id="embodimentDelimiter" value="-" type="string" />
+				<property id="embodimentNumber" value="" type="string" />
+				<property id="additionalDelimiter" value="." type="string" />
+				<property id="additionalNumber" value="" type="string" />
+				<property id="documentDelimiter" value=" " type="string" />
+				<property id="documentNumber" value="" type="string" />
+			</property>
+			<property id="mass" value="13.992718" type="double" />
+			<property id="material">
+				<property id="density" value="7856" type="double" />
+				<property id="location" value="" type="string" />
+				<property id="name" value="Сталь 10 ГОСТ 1050-2013" type="string" />
+			</property>
+			<property id="name" fromSource="true" value="Деталь" type="string" />
+			<property id="notSected" fromSource="true" value="752" type="int" />
+			<property id="organization" fromSource="true" value="" type="string" />
+			<property id="specRoughSign" value="0" type="int" />
+			<property id="specRoughValue" value="" type="string" />
+			<property id="zone" type="empty" />
+		</groupInfObject>
+		<groupInfObject id="3e128276-460f-45e5-bc58-53a9ba9e87bd" type="component" actual="true" nonGrouping="false" spUsed="allStyles" hide="false" layoutGeometry="false" source="ext_model" isAdditionNum="false" setMaterialName="false" prodCopy="false">
+			<ownerEmbodiment id="a11f8666-7ffe-4e5f-8948-7cc1f22408d8">
+				<property id="count" value="1" type="int" />
+			</ownerEmbodiment>
+			<instance id="52ca145f-6ddd-438b-9519-0849a15d0bb2" />
+			<property id="accuracyClass" fromSource="true" value="c" type="string" />
+			<property id="author" fromSource="true" value="hara1" type="string" />
+			<property id="featureType" value="detail" type="string" />
+			<property id="format" fromSource="true" value="" type="string" />
+			<property id="fromExternalLibrary" value="false" type="bool" />
+			<property id="marking" fromSource="true" type="empty">
+				<property id="base" value="" type="string" />
+				<property id="embodimentDelimiter" value="-" type="string" />
+				<property id="embodimentNumber" value="" type="string" />
+				<property id="additionalDelimiter" value="." type="string" />
+				<property id="additionalNumber" value="" type="string" />
+				<property id="documentDelimiter" value=" " type="string" />
+			</property>
+			<property id="mass" fromSource="true" value="10.455432" type="double" />
+			<property id="material" fromSource="true" type="empty">
+				<property id="density" value="7856" type="double" />
+				<property id="location" value="" type="string" />
+				<property id="name" value="Сталь 10 ГОСТ 1050-2013" type="string" />
+			</property>
+			<property id="name" fromSource="true" value="Деталь" type="string" />
+			<property id="notSected" fromSource="true" value="752" type="int" />
+			<property id="organization" fromSource="true" value="" type="string" />
+			<property id="specRoughSign" fromSource="true" value="0" type="int" />
+			<property id="specRoughValue" fromSource="true" value="" type="string" />
+			<property id="variantName" fromSource="true" value="" type="string" />
+			<property id="zone" type="empty" />
+		</groupInfObject>
+		<groupInfObject id="a0fe681e-af72-4965-9300-295b956cbe89" type="component" actual="true" nonGrouping="false" spUsed="allStyles" hide="false" layoutGeometry="false" source="ext_model" isAdditionNum="false" setMaterialName="false" prodCopy="false">
+			<ownerEmbodiment id="a11f8666-7ffe-4e5f-8948-7cc1f22408d8">
+				<property id="count" value="1" type="int" />
+			</ownerEmbodiment>
+			<instance id="55fc9da6-c862-4831-b83d-76f0900a66cb" />
+			<property id="accuracyClass" fromSource="true" value="c" type="string" />
+			<property id="author" fromSource="true" value="hara1" type="string" />
+			<property id="featureType" value="detail" type="string" />
+			<property id="format" fromSource="true" value="" type="string" />
+			<property id="fromExternalLibrary" value="false" type="bool" />
+			<property id="marking" fromSource="true" type="empty">
+				<property id="base" value="" type="string" />
+				<property id="embodimentDelimiter" value="-" type="string" />
+				<property id="embodimentNumber" value="" type="string" />
+				<property id="additionalDelimiter" value="." type="string" />
+				<property id="additionalNumber" value="" type="string" />
+				<property id="documentDelimiter" value=" " type="string" />
+			</property>
+			<property id="mass" fromSource="true" value="1.028264" type="double" />
+			<property id="material" fromSource="true" type="empty">
+				<property id="density" value="7856" type="double" />
+				<property id="location" value="" type="string" />
+				<property id="name" value="Сталь 10 ГОСТ 1050-2013" type="string" />
+			</property>
+			<property id="name" fromSource="true" value="Ведущий диск с пальцем" type="string" />
+			<property id="notSected" fromSource="true" value="752" type="int" />
+			<property id="organization" fromSource="true" value="" type="string" />
+			<property id="specRoughSign" fromSource="true" value="0" type="int" />
+			<property id="specRoughValue" fromSource="true" value="" type="string" />
+			<property id="variantName" fromSource="true" value="" type="string" />
+			<property id="zone" type="empty" />
+		</groupInfObject>
+		<infObject id="6e57ad25-a58d-4ece-983f-f48469543d47" type="component" actual="true" nonGrouping="false" spUsed="allStyles" hide="false" layoutGeometry="false" source="ext_model" isAdditionNum="false" setMaterialName="false" prodCopy="false">
+			<document curEmbKey="2bae7c1b-cd65-4698-8ff1-200ad2f49463" fromSource="true" mainSource="true" formatSource="true">
+				<property id="fullFileName" value="плашка под детали.m3d" />
+			</document>
+			<ownerEmbodiment id="a11f8666-7ffe-4e5f-8948-7cc1f22408d8">
+				<property id="count" value="1" type="int" />
+			</ownerEmbodiment>
+			<property id="accuracyClass" calc="true" value="c" type="string" />
+			<property id="author" fromSource="true" value="hara1" type="string" />
+			<property id="featureType" calc="true" value="detail" type="string" />
+			<property id="fromExternalLibrary" calc="true" value="false" type="bool" />
+			<property id="marking" fromSource="true" type="empty">
+				<property id="base" value="" type="string" />
+				<property id="embodimentDelimiter" value="-" type="string" />
+				<property id="embodimentNumber" value="" type="string" />
+				<property id="additionalDelimiter" value="." type="string" />
+				<property id="additionalNumber" value="" type="string" />
+				<property id="documentDelimiter" value=" " type="string" />
+				<property id="documentNumber" value="" type="string" />
+			</property>
+			<property id="mass" calc="true" value="13.992718" type="double" />
+			<property id="material">
+				<property id="density" calc="true" value="7856" type="double" />
+				<property id="location" calc="true" value="" type="string" />
+				<property id="name" calc="true" value="Сталь 10 ГОСТ 1050-2013" type="string" />
+			</property>
+			<property id="name" fromSource="true" value="Деталь" type="string" />
+			<property id="notSected" fromSource="true" value="752" type="int" />
+			<property id="organization" fromSource="true" value="" type="string" />
+			<property id="spcObjNumber" fromSource="false" value="0.000000" type="string" />
+			<property id="specRoughSign" calc="true" value="0" type="int" />
+			<property id="specRoughValue" calc="true" value="" type="string" />
+		</infObject>
+		<infObject id="52ca145f-6ddd-438b-9519-0849a15d0bb2" type="component" actual="true" nonGrouping="false" spUsed="allStyles" hide="false" layoutGeometry="false" source="ext_model" isAdditionNum="false" setMaterialName="false" prodCopy="false">
+			<document curEmbKey="7b81b155-2621-4380-bd02-b0456ea83158" fromSource="true" mainSource="true" formatSource="true">
+				<property id="fullFileName" value="Мальтийский механизм.m3d" />
+			</document>
+			<ownerEmbodiment id="a11f8666-7ffe-4e5f-8948-7cc1f22408d8">
+				<property id="count" value="1" type="int" />
+			</ownerEmbodiment>
+			<property id="accuracyClass" calc="true" fromSource="true" value="c" type="string" />
+			<property id="author" fromSource="true" value="hara1" type="string" />
+			<property id="featureType" calc="true" value="detail" type="string" />
+			<property id="format" fromSource="true" value="" type="string" />
+			<property id="fromExternalLibrary" calc="true" value="false" type="bool" />
+			<property id="marking" fromSource="true" type="empty">
+				<property id="base" value="" type="string" />
+				<property id="embodimentDelimiter" value="-" type="string" />
+				<property id="embodimentNumber" value="" type="string" />
+				<property id="additionalDelimiter" value="." type="string" />
+				<property id="additionalNumber" value="" type="string" />
+				<property id="documentDelimiter" value=" " type="string" />
+			</property>
+			<property id="mass" calc="true" fromSource="true" value="10.455432" type="double" />
+			<property id="material" fromSource="true" type="empty">
+				<property id="density" calc="true" value="7856" type="double" />
+				<property id="location" calc="true" value="" type="string" />
+				<property id="name" calc="true" value="Сталь 10 ГОСТ 1050-2013" type="string" />
+			</property>
+			<property id="name" fromSource="true" value="Деталь" type="string" />
+			<property id="notSected" fromSource="true" value="752" type="int" />
+			<property id="organization" fromSource="true" value="" type="string" />
+			<property id="spcObjNumber" fromSource="false" value="0.000000" type="string" />
+			<property id="specRoughSign" calc="true" fromSource="true" value="0" type="int" />
+			<property id="specRoughValue" calc="true" fromSource="true" value="" type="string" />
+			<property id="variantName" fromSource="true" value="" type="string" />
+		</infObject>
+		<infObject id="55fc9da6-c862-4831-b83d-76f0900a66cb" type="component" actual="true" nonGrouping="false" spUsed="allStyles" hide="false" layoutGeometry="false" source="ext_model" isAdditionNum="false" setMaterialName="false" prodCopy="false">
+			<document curEmbKey="8d230576-354a-42fc-9645-3883b49446bc" fromSource="true" mainSource="true" formatSource="true">
+				<property id="fullFileName" value="Ведущий диск с пальцем.m3d" />
+			</document>
+			<ownerEmbodiment id="a11f8666-7ffe-4e5f-8948-7cc1f22408d8">
+				<property id="count" value="1" type="int" />
+			</ownerEmbodiment>
+			<property id="accuracyClass" calc="true" fromSource="true" value="c" type="string" />
+			<property id="author" fromSource="true" value="hara1" type="string" />
+			<property id="featureType" calc="true" value="detail" type="string" />
+			<property id="format" fromSource="true" value="" type="string" />
+			<property id="fromExternalLibrary" calc="true" value="false" type="bool" />
+			<property id="marking" fromSource="true" type="empty">
+				<property id="base" value="" type="string" />
+				<property id="embodimentDelimiter" value="-" type="string" />
+				<property id="embodimentNumber" value="" type="string" />
+				<property id="additionalDelimiter" value="." type="string" />
+				<property id="additionalNumber" value="" type="string" />
+				<property id="documentDelimiter" value=" " type="string" />
+			</property>
+			<property id="mass" calc="true" fromSource="true" value="1.028264" type="double" />
+			<property id="material" fromSource="true" type="empty">
+				<property id="density" calc="true" value="7856" type="double" />
+				<property id="location" calc="true" value="" type="string" />
+				<property id="name" calc="true" value="Сталь 10 ГОСТ 1050-2013" type="string" />
+			</property>
+			<property id="name" fromSource="true" value="Ведущий диск с пальцем" type="string" />
+			<property id="notSected" fromSource="true" value="752" type="int" />
+			<property id="organization" fromSource="true" value="" type="string" />
+			<property id="spcObjNumber" fromSource="false" value="0.000000" type="string" />
+			<property id="specRoughSign" calc="true" fromSource="true" value="0" type="int" />
+			<property id="specRoughValue" calc="true" fromSource="true" value="" type="string" />
+			<property id="variantName" fromSource="true" value="" type="string" />
+		</infObject>
+		<infObject id="a11f8666-7ffe-4e5f-8948-7cc1f22408d8" type="embodiment" spUsed="allStyles" setMaterialName="false" prodCopy="false">
+			<property id="accuracyClass" calc="true" value="c" type="string" />
+			<property id="marking" type="empty">
+				<property id="base" value="" type="string" />
+				<property id="embodimentDelimiter" value="-" type="string" />
+				<property id="embodimentNumber" value="" type="string" />
+				<property id="additionalDelimiter" value="." type="string" />
+				<property id="additionalNumber" value="" type="string" />
+				<property id="documentDelimiter" value=" " type="string" />
+				<property id="documentNumber" value="" type="string" />
+			</property>
+			<property id="mass" calc="true" value="25.476413" type="double" />
+			<property id="material">
+				<property id="density" calc="true" value="7856" type="double" />
+				<property id="location" calc="true" value="" type="string" />
+				<property id="name" calc="true" value="Сталь 10 ГОСТ 1050-2013" type="string" />
+			</property>
+			<property id="name" value="Сборка" type="string" />
+			<property id="notSected" value="752" type="int" />
+			<property id="specRoughSign" calc="true" value="0" type="int" />
+			<property id="specRoughValue" calc="true" value="" type="string" />
+		</infObject>
+		<document id="25d72dbc-5136-411c-9585-f29d2caf0309" curEmbKey="a11f8666-7ffe-4e5f-8948-7cc1f22408d8" prodCopy="false" setMaterialName="false">
+			<property id="author" value="hara1" type="string" />
+			<property id="comment" value="" type="string" />
+			<property id="fullFileName" calc="true" value="C:\учеба\5 семестр\(ОКТО) основы конструкции технологического оборудования\Практики\Практическая работа №1 (мальтийский механизм)\Сборка.a3d" type="string" />
+			<property id="organization" value="" type="string" />
+		</document>
+	</product>
+</document>

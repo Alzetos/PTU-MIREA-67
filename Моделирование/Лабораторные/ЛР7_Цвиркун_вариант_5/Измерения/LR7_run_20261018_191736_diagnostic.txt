@@ -1,0 +1,35 @@
+0.000 START version=5 components=21
+0.000 CSV rows=0 active=0
+0.000 RUN loop entered
+0.100 REGISTER part=1 name=Lathe Comp 1 owner=Conveyor
+59.000 HEARTBEAT records=1 active=1 components=22
+59.000 CSV rows=1 active=1
+119.100 HEARTBEAT records=1 active=1 components=22
+119.100 CSV rows=1 active=1
+179.200 HEARTBEAT records=1 active=1 components=22
+179.200 CSV rows=1 active=1
+239.300 HEARTBEAT records=1 active=1 components=22
+239.300 CSV rows=1 active=1
+299.300 HEARTBEAT records=1 active=1 components=22
+299.300 CSV rows=1 active=1
+359.300 HEARTBEAT records=1 active=1 components=22
+359.300 CSV rows=1 active=1
+419.300 HEARTBEAT records=1 active=1 components=22
+419.300 CSV rows=1 active=1
+479.300 HEARTBEAT records=1 active=1 components=22
+479.300 CSV rows=1 active=1
+539.300 HEARTBEAT records=1 active=1 components=22
+539.300 CSV rows=1 active=1
+545.300 COMPLETE_OUTPUT part=1
+599.300 HEARTBEAT records=1 active=0 components=21
+599.300 CSV rows=1 active=0
+600.000 REGISTER part=2 name=Lathe Comp 1 owner=Conveyor
+659.300 HEARTBEAT records=2 active=1 components=22
+659.300 CSV rows=2 active=1
+719.300 HEARTBEAT records=2 active=1 components=22
+719.300 CSV rows=2 active=1
+779.300 HEARTBEAT records=2 active=1 components=22
+779.300 CSV rows=2 active=1
+839.300 HEARTBEAT records=2 active=1 components=22
+839.300 CSV rows=2 active=1
+882.000 CSV rows=2 active=1

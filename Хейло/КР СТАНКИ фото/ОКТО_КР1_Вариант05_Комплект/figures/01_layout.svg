@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1530" viewBox="0 0 2000 1530">
+  <rect width="2000" height="1530" fill="white" />
+  <text font-family="Arial" font-size="44" font-weight="bold" x="570.015625" y="57.14" fill="#111111">Планировка роботизированной ячейки</text>
+  <text font-family="Arial" font-size="34" font-weight="normal" x="698.5234375" y="121.53999999999999" fill="#111111">Габариты ограждения 3600 × 2200 мм</text>
+  <rect stroke-width="3" x="120" y="165" width="1760" height="1075.5555555555554" fill="white" stroke="#222222" />
+  <circle stroke-width="3" stroke-dasharray="10 10" cx="902.2222222222222" cy="800.5555555555555" r="276.22222222222223" fill="none" stroke="#aaaaaa" />
+  <polyline stroke-width="4" points="540,615 610,615 610,725 665,725" fill="none" stroke="#333333" />
+  <polyline stroke-width="4" points="540,800 610,800 610,725" fill="none" stroke="#333333" />
+  <polyline stroke-width="4" points="665,725 700,725 700,712.5555555555555 788.4444444444443,712.5555555555555" fill="none" stroke="#333333" />
+  <polygon points="788.4444444444443,712.5555555555555 770.4444444444443,704.5555555555555 770.4444444444443,720.5555555555555" fill="#333333" />
+  <polyline stroke-width="4" points="665,725 665,751.6666666666666 788.4444444444443,751.6666666666666" fill="none" stroke="#333333" />
+  <polygon points="788.4444444444443,751.6666666666666 770.4444444444443,743.6666666666666 770.4444444444443,759.6666666666666" fill="#333333" />
+  <text font-family="Arial" font-size="28" font-weight="normal" x="258.5625" y="921.1800000000001" fill="#111111">Подача шаттлами в A0 / A1</text>
+  <polyline stroke-width="4" points="814.4444444444443,726.5555555555555 875,760 875,820 902.2222222222222,857.8888888888889" fill="none" stroke="#333333" stroke-dasharray="10 8" />
+  <polygon points="902.2222222222222,857.8888888888889 898.2163928624237,838.6027972386821 885.2224541067397,847.9386183388069" fill="#333333" />
+  <polyline stroke-width="4" points="807.4444444444443,765.6666666666666 829,827 887.2222222222222,873.8888888888889" fill="none" stroke="#333333" />
+  <polygon points="887.2222222222222,873.8888888888889 878.2210347523882,856.3680834241592 868.1853647067609,868.8294367509571" fill="#333333" />
+  <polyline stroke-width="4" points="915.2222222222222,868.8888888888889 995.0,766.6666666666666" fill="none" stroke="#333333" />
+  <polygon points="995.0,766.6666666666666 977.6189037191949,775.9347566574568 990.2322806297378,785.7786747245977" fill="#333333" />
+  <polyline stroke-width="4" points="1016.0,751.6666666666666 1280,751.6666666666666" fill="none" stroke="#333333" />
+  <polygon points="1280,751.6666666666666 1262.0,743.6666666666666 1262.0,759.6666666666666" fill="#333333" />
+  <polyline stroke-width="4" points="1510,835 1510,950" fill="none" stroke="#333333" />
+  <polygon points="1510,950 1518.0,932.0 1502.0,932.0" fill="#333333" />
+  <rect stroke-width="2" x="875.2222222222222" y="895.8888888888889" width="54" height="104.11111111111109" fill="#e6e6e6" stroke="#888888" />
+  <text font-family="Arial" font-size="28" font-weight="normal" x="946" y="958.6800000000001" fill="#111111">Канал кассет</text>
+  <rect stroke-width="3" x="190" y="555" width="350" height="120" fill="#f2f2f2" stroke="#222222" />
+  <text font-family="Arial" font-size="36" font-weight="bold" x="296.5" y="603.12" fill="#111111">Подвой</text>
+  <text font-family="Arial" font-size="36" font-weight="bold" x="281.0" y="649.2" fill="#111111">32 гнезда</text>
+  <rect stroke-width="3" x="190" y="740" width="350" height="120" fill="#f2f2f2" stroke="#222222" />
+  <text font-family="Arial" font-size="36" font-weight="bold" x="297.0" y="788.12" fill="#111111">Привой</text>
+  <text font-family="Arial" font-size="36" font-weight="bold" x="281.0" y="834.2" fill="#111111">32 гнезда</text>
+  <rect stroke-width="3" x="1280" y="645" width="460" height="190" fill="#f2f2f2" stroke="#222222" />
+  <text font-family="Arial" font-size="36" font-weight="bold" x="1342.0" y="728.12" fill="#111111">Парафинирование</text>
+  <text font-family="Arial" font-size="36" font-weight="bold" x="1414.0" y="774.2" fill="#111111">и стекание</text>
+  <rect stroke-width="3" x="1280" y="950" width="460" height="165" fill="#f2f2f2" stroke="#222222" />
+  <text font-family="Arial" font-size="36" font-weight="bold" x="1398.0" y="1020.62" fill="#111111">Охлаждение</text>
+  <text font-family="Arial" font-size="36" font-weight="bold" x="1425.5078125" y="1066.7" fill="#111111">и выдача</text>
+  <rect stroke-width="3" x="700" y="1000" width="425" height="160" fill="#f2f2f2" stroke="#222222" />
+  <text font-family="Arial" font-size="34" font-weight="bold" x="736.0" y="1068.78" fill="#111111">Санитарный модуль</text>
+  <text font-family="Arial" font-size="34" font-weight="bold" x="819.5" y="1112.3" fill="#111111">44 кассеты</text>
+  <rect stroke-width="3" x="210" y="1030" width="330" height="130" fill="#f2f2f2" stroke="#222222" />
+  <text font-family="Arial" font-size="32" font-weight="normal" x="320.0" y="1084.44" fill="#111111">Сервис</text>
+  <text font-family="Arial" font-size="32" font-weight="normal" x="261.515625" y="1125.4" fill="#111111">и сбор отходов</text>
+  <circle cx="804.4444444444443" cy="712.5555555555555" r="9" fill="#111111" />
+  <text font-family="Arial" font-size="38" font-weight="bold" x="788.5" y="676.78" fill="#111111">A1</text>
+  <circle cx="804.4444444444443" cy="751.6666666666666" r="9" fill="#111111" />
+  <text font-family="Arial" font-size="38" font-weight="bold" x="718.5" y="808.78" fill="#111111">A0</text>
+  <circle cx="1000.0" cy="751.6666666666666" r="9" fill="#111111" />
+  <text font-family="Arial" font-size="38" font-weight="bold" x="1034.0" y="739.78" fill="#111111">B</text>
+  <circle cx="902.2222222222222" cy="873.8888888888889" r="9" fill="#111111" />
+  <text font-family="Arial" font-size="38" font-weight="bold" x="829.0" y="911.78" fill="#111111">C</text>
+  <circle cx="902.2222222222222" cy="800.5555555555555" r="9" fill="#111111" />
+  <polyline stroke-width="2" points="884.2222222222222,800.5555555555555 920.2222222222222,800.5555555555555" fill="none" stroke="#333333" />
+  <polyline stroke-width="2" points="902.2222222222222,782.5555555555555 902.2222222222222,818.5555555555555" fill="none" stroke="#333333" />
+  <text font-family="Arial" font-size="38" font-weight="bold" x="925.0" y="778.78" fill="#111111">O</text>
+  <text font-family="Arial" font-size="32" font-weight="bold" x="962.0078125" y="608.92" fill="#111111">Ось робота</text>
+  <polyline stroke-width="2" points="1055,630 965,665 905,778" fill="none" stroke="#777777" />
+  <polyline stroke-width="3" points="1550,420 1700,420" fill="none" stroke="#333333" />
+  <polygon points="1700,420 1682.0,412.0 1682.0,428.0" fill="#333333" />
+  <polyline stroke-width="3" points="1550,420 1550,285" fill="none" stroke="#333333" />
+  <polygon points="1550,285 1542.0,303.0 1558.0,303.0" fill="#333333" />
+  <text font-family="Arial" font-size="34" font-weight="bold" x="1725.5" y="430.54" fill="#111111">X</text>
+  <text font-family="Arial" font-size="34" font-weight="bold" x="1538.5" y="265.54" fill="#111111">Y</text>
+  <text font-family="Arial" font-size="30" font-weight="normal" x="1370.515625" y="503.3" fill="#111111">Y — в глубину ячейки</text>
+  <text font-family="Arial" font-size="36" font-weight="bold" x="201" y="252.16" fill="#111111">A0, A1 — два банка загрузки</text>
+  <text font-family="Arial" font-size="32" font-weight="normal" x="201" y="324.91999999999996" fill="#111111">C — рез; B — сборка и передача на выход</text>
+  <text font-family="Arial" font-size="32" font-weight="normal" x="201" y="395.91999999999996" fill="#111111">Цикл робота: A0 или A1 → C → B</text>
+  <text font-family="Arial" font-size="32" font-weight="bold" x="778.0" y="1205.42" fill="#111111">Сторона оператора</text>
+  <text font-family="Arial" font-size="32" font-weight="normal" x="541.5234375" y="1303.92" fill="#111111">Пунктирная окружность — проекция зоны робота Ø 1130 мм.</text>
+  <text font-family="Arial" font-size="32" font-weight="normal" x="535.5078125" y="1372.92" fill="#111111">Шкаф управления и панель размещены снаружи ограждения.</text>
+  <text font-family="Arial" font-size="30" font-weight="normal" x="370.0546875" y="1451.8" fill="#111111">Схема компоновочная. Контуры модулей условные; координаты точек — по таблице 1.3.</text>
+</svg>

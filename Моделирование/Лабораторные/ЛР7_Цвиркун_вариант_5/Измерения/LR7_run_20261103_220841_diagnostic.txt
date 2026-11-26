@@ -1,0 +1,462 @@
+0.000 START version=5 components=22
+0.000 CSV rows=0 active=0
+0.000 RUN loop entered
+0.100 REGISTER part=1 name=Lathe Comp 1 owner=Conveyor
+59.000 HEARTBEAT records=1 active=1 components=23
+59.000 CSV rows=1 active=1
+80.100 REGISTER part=2 name=Lathe Comp 1 owner=Conveyor
+119.100 HEARTBEAT records=2 active=2 components=24
+119.100 CSV rows=2 active=2
+160.100 REGISTER part=3 name=Lathe Comp 1 owner=Conveyor
+179.200 HEARTBEAT records=3 active=3 components=25
+179.200 CSV rows=3 active=3
+188.600 COMPLETE_OUTPUT part=1
+239.300 HEARTBEAT records=3 active=2 components=24
+239.300 CSV rows=3 active=2
+240.100 REGISTER part=4 name=Lathe Comp 1 owner=Conveyor
+299.300 HEARTBEAT records=4 active=3 components=25
+299.300 CSV rows=4 active=3
+305.200 COMPLETE_OUTPUT part=2
+320.000 REGISTER part=5 name=Lathe Comp 1 owner=Conveyor
+359.300 HEARTBEAT records=5 active=3 components=25
+359.300 CSV rows=5 active=3
+393.800 COMPLETE_OUTPUT part=3
+400.000 REGISTER part=6 name=Lathe Comp 1 owner=Conveyor
+419.300 HEARTBEAT records=6 active=3 components=25
+419.300 CSV rows=6 active=3
+479.300 HEARTBEAT records=6 active=3 components=25
+479.300 CSV rows=6 active=3
+480.000 REGISTER part=7 name=Lathe Comp 1 owner=Conveyor
+482.300 COMPLETE_OUTPUT part=4
+539.300 HEARTBEAT records=7 active=3 components=25
+539.300 CSV rows=7 active=3
+560.000 REGISTER part=8 name=Lathe Comp 1 owner=Conveyor
+570.800 COMPLETE_OUTPUT part=5
+599.300 HEARTBEAT records=8 active=3 components=25
+599.300 CSV rows=8 active=3
+640.000 REGISTER part=9 name=Lathe Comp 1 owner=Conveyor
+659.300 HEARTBEAT records=9 active=4 components=26
+659.300 CSV rows=9 active=4
+659.400 COMPLETE_OUTPUT part=6
+719.300 HEARTBEAT records=9 active=3 components=25
+719.300 CSV rows=9 active=3
+720.000 REGISTER part=10 name=Lathe Comp 1 owner=Conveyor
+763.700 COMPLETE_OUTPUT part=7
+779.300 HEARTBEAT records=10 active=3 components=25
+779.300 CSV rows=10 active=3
+800.000 REGISTER part=11 name=Lathe Comp 1 owner=Conveyor
+839.300 HEARTBEAT records=11 active=4 components=26
+839.300 CSV rows=11 active=4
+844.000 COMPLETE_OUTPUT part=8
+880.000 REGISTER part=12 name=Lathe Comp 1 owner=Conveyor
+899.300 HEARTBEAT records=12 active=4 components=26
+899.300 CSV rows=12 active=4
+932.500 COMPLETE_OUTPUT part=9
+959.300 HEARTBEAT records=12 active=3 components=25
+959.300 CSV rows=12 active=3
+960.000 REGISTER part=13 name=Lathe Comp 1 owner=Conveyor
+1019.300 HEARTBEAT records=13 active=4 components=26
+1019.300 CSV rows=13 active=4
+1031.800 COMPLETE_OUTPUT part=10
+1040.000 REGISTER part=14 name=Lathe Comp 1 owner=Conveyor
+1079.400 HEARTBEAT records=14 active=4 components=26
+1079.400 CSV rows=14 active=4
+1120.000 REGISTER part=15 name=Lathe Comp 1 owner=Conveyor
+1120.300 COMPLETE_OUTPUT part=11
+1139.500 HEARTBEAT records=15 active=4 components=26
+1139.500 CSV rows=15 active=4
+1199.600 HEARTBEAT records=15 active=4 components=26
+1199.600 CSV rows=15 active=4
+1200.000 REGISTER part=16 name=Lathe Comp 1 owner=Conveyor
+1208.800 COMPLETE_OUTPUT part=12
+1259.700 HEARTBEAT records=16 active=4 components=26
+1259.700 CSV rows=16 active=4
+1280.100 REGISTER part=17 name=Lathe Comp 1 owner=Conveyor
+1297.400 COMPLETE_OUTPUT part=13
+1319.800 HEARTBEAT records=17 active=4 components=26
+1319.800 CSV rows=17 active=4
+1360.100 REGISTER part=18 name=Lathe Comp 1 owner=Conveyor
+1379.900 HEARTBEAT records=18 active=5 components=27
+1379.900 CSV rows=18 active=5
+1385.900 COMPLETE_OUTPUT part=14
+1440.000 HEARTBEAT records=18 active=4 components=26
+1440.000 CSV rows=18 active=4
+1440.100 REGISTER part=19 name=Lathe Comp 1 owner=Conveyor
+1489.000 COMPLETE_OUTPUT part=15
+1500.100 HEARTBEAT records=19 active=4 components=26
+1500.100 CSV rows=19 active=4
+1520.100 REGISTER part=20 name=Lathe Comp 1 owner=Conveyor
+1560.200 HEARTBEAT records=20 active=5 components=27
+1560.200 CSV rows=20 active=5
+1577.500 COMPLETE_OUTPUT part=16
+1600.100 REGISTER part=21 name=Lathe Comp 1 owner=Conveyor
+1620.300 HEARTBEAT records=21 active=5 components=27
+1620.300 CSV rows=21 active=5
+1667.600 COMPLETE_OUTPUT part=17
+1680.100 REGISTER part=22 name=Lathe Comp 1 owner=Conveyor
+1680.400 HEARTBEAT records=22 active=5 components=27
+1680.400 CSV rows=22 active=5
+1740.500 HEARTBEAT records=22 active=5 components=27
+1740.500 CSV rows=22 active=5
+1756.100 COMPLETE_OUTPUT part=18
+1760.100 REGISTER part=23 name=Lathe Comp 1 owner=Conveyor
+1800.600 HEARTBEAT records=23 active=5 components=27
+1800.600 CSV rows=23 active=5
+1840.100 REGISTER part=24 name=Lathe Comp 1 owner=Conveyor
+1844.600 COMPLETE_OUTPUT part=19
+1860.700 HEARTBEAT records=24 active=5 components=27
+1860.700 CSV rows=24 active=5
+1920.100 REGISTER part=25 name=Lathe Comp 1 owner=Conveyor
+1920.800 HEARTBEAT records=25 active=6 components=28
+1920.800 CSV rows=25 active=6
+1941.500 COMPLETE_OUTPUT part=20
+1980.900 HEARTBEAT records=25 active=5 components=27
+1980.900 CSV rows=25 active=5
+2000.100 REGISTER part=26 name=Lathe Comp 1 owner=Conveyor
+2030.000 COMPLETE_OUTPUT part=21
+2041.000 HEARTBEAT records=26 active=5 components=27
+2041.000 CSV rows=26 active=5
+2080.100 REGISTER part=27 name=Lathe Comp 1 owner=Conveyor
+2101.100 HEARTBEAT records=27 active=6 components=28
+2101.100 CSV rows=27 active=6
+2118.500 COMPLETE_OUTPUT part=22
+2160.100 REGISTER part=28 name=Lathe Comp 1 owner=Conveyor
+2161.200 HEARTBEAT records=28 active=6 components=28
+2161.200 CSV rows=28 active=6
+2207.100 COMPLETE_OUTPUT part=23
+2221.300 HEARTBEAT records=28 active=5 components=27
+2221.300 CSV rows=28 active=5
+2240.100 REGISTER part=29 name=Lathe Comp 1 owner=Conveyor
+2281.400 HEARTBEAT records=29 active=6 components=28
+2281.400 CSV rows=29 active=6
+2296.800 COMPLETE_OUTPUT part=24
+2320.100 REGISTER part=30 name=Lathe Comp 1 owner=Conveyor
+2341.500 HEARTBEAT records=30 active=6 components=28
+2341.500 CSV rows=30 active=6
+2385.300 COMPLETE_OUTPUT part=25
+2400.100 REGISTER part=31 name=Lathe Comp 1 owner=Conveyor
+2401.600 HEARTBEAT records=31 active=6 components=28
+2401.600 CSV rows=31 active=6
+2461.700 HEARTBEAT records=31 active=6 components=28
+2461.700 CSV rows=31 active=6
+2473.900 COMPLETE_OUTPUT part=26
+2480.100 REGISTER part=32 name=Lathe Comp 1 owner=Conveyor
+2521.800 HEARTBEAT records=32 active=6 components=28
+2521.800 CSV rows=32 active=6
+2560.100 REGISTER part=33 name=Lathe Comp 1 owner=Conveyor
+2575.000 COMPLETE_OUTPUT part=27
+2581.900 HEARTBEAT records=33 active=6 components=28
+2581.900 CSV rows=33 active=6
+2640.100 REGISTER part=34 name=Lathe Comp 1 owner=Conveyor
+2642.000 HEARTBEAT records=34 active=7 components=29
+2642.000 CSV rows=34 active=7
+2663.500 COMPLETE_OUTPUT part=28
+2702.100 HEARTBEAT records=34 active=6 components=28
+2702.100 CSV rows=34 active=6
+2720.100 REGISTER part=35 name=Lathe Comp 1 owner=Conveyor
+2762.200 HEARTBEAT records=35 active=7 components=29
+2762.200 CSV rows=35 active=7
+2788.600 COMPLETE_OUTPUT part=29
+2800.100 REGISTER part=36 name=Lathe Comp 1 owner=Conveyor
+2822.300 HEARTBEAT records=36 active=7 components=29
+2822.300 CSV rows=36 active=7
+2877.400 COMPLETE_OUTPUT part=30
+2880.100 REGISTER part=37 name=Lathe Comp 1 owner=Conveyor
+2882.400 HEARTBEAT records=37 active=7 components=29
+2882.400 CSV rows=37 active=7
+2942.500 HEARTBEAT records=37 active=7 components=29
+2942.500 CSV rows=37 active=7
+2960.100 REGISTER part=38 name=Lathe Comp 1 owner=Conveyor
+2966.100 COMPLETE_OUTPUT part=31
+3002.600 HEARTBEAT records=38 active=7 components=29
+3002.600 CSV rows=38 active=7
+3040.100 REGISTER part=39 name=Lathe Comp 1 owner=Conveyor
+3054.900 COMPLETE_OUTPUT part=32
+3062.700 HEARTBEAT records=39 active=7 components=29
+3062.700 CSV rows=39 active=7
+3120.100 REGISTER part=40 name=Lathe Comp 1 owner=Conveyor
+3122.800 HEARTBEAT records=40 active=8 components=30
+3122.800 CSV rows=40 active=8
+3143.800 COMPLETE_OUTPUT part=33
+3182.900 HEARTBEAT records=40 active=7 components=29
+3182.900 CSV rows=40 active=7
+3200.100 REGISTER part=41 name=Lathe Comp 1 owner=Conveyor
+3232.800 COMPLETE_OUTPUT part=34
+3243.000 HEARTBEAT records=41 active=7 components=29
+3243.000 CSV rows=41 active=7
+3280.100 REGISTER part=42 name=Lathe Comp 1 owner=Conveyor
+3303.100 HEARTBEAT records=42 active=8 components=30
+3303.100 CSV rows=42 active=8
+3321.800 COMPLETE_OUTPUT part=35
+3360.100 REGISTER part=43 name=Lathe Comp 1 owner=Conveyor
+3363.200 HEARTBEAT records=43 active=8 components=30
+3363.200 CSV rows=43 active=8
+3410.800 COMPLETE_OUTPUT part=36
+3423.300 HEARTBEAT records=43 active=7 components=29
+3423.300 CSV rows=43 active=7
+3440.100 REGISTER part=44 name=Lathe Comp 1 owner=Conveyor
+3483.400 HEARTBEAT records=44 active=8 components=30
+3483.400 CSV rows=44 active=8
+3499.700 COMPLETE_OUTPUT part=37
+3520.100 REGISTER part=45 name=Lathe Comp 1 owner=Conveyor
+3543.500 HEARTBEAT records=45 active=8 components=30
+3543.500 CSV rows=45 active=8
+3600.100 REGISTER part=46 name=Lathe Comp 1 owner=Conveyor
+3603.600 HEARTBEAT records=46 active=9 components=31
+3603.600 CSV rows=46 active=9
+3603.700 COMPLETE_OUTPUT part=38
+3663.700 HEARTBEAT records=46 active=8 components=30
+3663.700 CSV rows=46 active=8
+3674.100 COMPLETE_OUTPUT part=39
+3680.100 REGISTER part=47 name=Lathe Comp 1 owner=Conveyor
+3723.800 HEARTBEAT records=47 active=8 components=30
+3723.800 CSV rows=47 active=8
+3760.100 REGISTER part=48 name=Lathe Comp 1 owner=Conveyor
+3762.900 COMPLETE_OUTPUT part=40
+3783.900 HEARTBEAT records=48 active=8 components=30
+3783.900 CSV rows=48 active=8
+3840.100 REGISTER part=49 name=Lathe Comp 1 owner=Conveyor
+3844.000 HEARTBEAT records=49 active=9 components=31
+3844.000 CSV rows=49 active=9
+3851.600 COMPLETE_OUTPUT part=41
+3904.100 HEARTBEAT records=49 active=8 components=30
+3904.100 CSV rows=49 active=8
+3920.100 REGISTER part=50 name=Lathe Comp 1 owner=Conveyor
+3940.400 COMPLETE_OUTPUT part=42
+3964.200 HEARTBEAT records=50 active=8 components=30
+3964.200 CSV rows=50 active=8
+4000.100 REGISTER part=51 name=Lathe Comp 1 owner=Conveyor
+4008.900 COMPLETE_OUTPUT part=43
+4024.300 HEARTBEAT records=51 active=8 components=30
+4024.300 CSV rows=51 active=8
+4080.100 REGISTER part=52 name=Lathe Comp 1 owner=Conveyor
+4081.600 COMPLETE_OUTPUT part=44
+4084.400 HEARTBEAT records=52 active=8 components=30
+4084.400 CSV rows=52 active=8
+4144.400 HEARTBEAT records=52 active=8 components=30
+4144.400 CSV rows=52 active=8
+4160.100 REGISTER part=53 name=Lathe Comp 1 owner=Conveyor
+4170.100 COMPLETE_OUTPUT part=45
+4204.400 HEARTBEAT records=53 active=8 components=30
+4204.400 CSV rows=53 active=8
+4240.100 REGISTER part=54 name=Lathe Comp 1 owner=Conveyor
+4258.600 COMPLETE_OUTPUT part=46
+4264.400 HEARTBEAT records=54 active=8 components=30
+4264.400 CSV rows=54 active=8
+4320.100 REGISTER part=55 name=Lathe Comp 1 owner=Conveyor
+4324.400 HEARTBEAT records=55 active=9 components=31
+4324.400 CSV rows=55 active=9
+4356.700 COMPLETE_OUTPUT part=47
+4384.400 HEARTBEAT records=55 active=8 components=30
+4384.400 CSV rows=55 active=8
+4400.100 REGISTER part=56 name=Lathe Comp 1 owner=Conveyor
+4444.400 HEARTBEAT records=56 active=9 components=31
+4444.400 CSV rows=56 active=9
+4445.200 COMPLETE_OUTPUT part=48
+4480.100 REGISTER part=57 name=Lathe Comp 1 owner=Conveyor
+4504.400 HEARTBEAT records=57 active=9 components=31
+4504.400 CSV rows=57 active=9
+4533.800 COMPLETE_OUTPUT part=49
+4560.100 REGISTER part=58 name=Lathe Comp 1 owner=Conveyor
+4564.400 HEARTBEAT records=58 active=9 components=31
+4564.400 CSV rows=58 active=9
+4622.300 COMPLETE_OUTPUT part=50
+4624.400 HEARTBEAT records=58 active=8 components=30
+4624.400 CSV rows=58 active=8
+4640.100 REGISTER part=59 name=Lathe Comp 1 owner=Conveyor
+4684.400 HEARTBEAT records=59 active=9 components=31
+4684.400 CSV rows=59 active=9
+4710.800 COMPLETE_OUTPUT part=51
+4720.100 REGISTER part=60 name=Lathe Comp 1 owner=Conveyor
+4744.400 HEARTBEAT records=60 active=9 components=31
+4744.400 CSV rows=60 active=9
+4800.100 REGISTER part=61 name=Lathe Comp 1 owner=Conveyor
+4804.400 HEARTBEAT records=61 active=10 components=32
+4804.400 CSV rows=61 active=10
+4805.900 COMPLETE_OUTPUT part=52
+4864.400 HEARTBEAT records=61 active=9 components=31
+4864.400 CSV rows=61 active=9
+4880.000 REGISTER part=62 name=Lathe Comp 1 owner=Conveyor
+4901.400 COMPLETE_OUTPUT part=53
+4924.400 HEARTBEAT records=62 active=9 components=31
+4924.400 CSV rows=62 active=9
+4960.000 REGISTER part=63 name=Lathe Comp 1 owner=Conveyor
+4984.400 HEARTBEAT records=63 active=10 components=32
+4984.400 CSV rows=63 active=10
+4991.100 COMPLETE_OUTPUT part=54
+5040.000 REGISTER part=64 name=Lathe Comp 1 owner=Conveyor
+5044.400 HEARTBEAT records=64 active=10 components=32
+5044.400 CSV rows=64 active=10
+5104.400 HEARTBEAT records=64 active=10 components=32
+5104.400 CSV rows=64 active=10
+5115.700 COMPLETE_OUTPUT part=55
+5120.000 REGISTER part=65 name=Lathe Comp 1 owner=Conveyor
+5164.400 HEARTBEAT records=65 active=10 components=32
+5164.400 CSV rows=65 active=10
+5200.000 REGISTER part=66 name=Lathe Comp 1 owner=Conveyor
+5204.500 COMPLETE_OUTPUT part=56
+5224.400 HEARTBEAT records=66 active=10 components=32
+5224.400 CSV rows=66 active=10
+5280.000 REGISTER part=67 name=Lathe Comp 1 owner=Conveyor
+5284.400 HEARTBEAT records=67 active=11 components=33
+5284.400 CSV rows=67 active=11
+5308.400 COMPLETE_OUTPUT part=57
+5344.400 HEARTBEAT records=67 active=10 components=32
+5344.400 CSV rows=67 active=10
+5360.000 REGISTER part=68 name=Lathe Comp 1 owner=Conveyor
+5378.900 COMPLETE_OUTPUT part=58
+5404.400 HEARTBEAT records=68 active=10 components=32
+5404.400 CSV rows=68 active=10
+5440.000 REGISTER part=69 name=Lathe Comp 1 owner=Conveyor
+5464.400 HEARTBEAT records=69 active=11 components=33
+5464.400 CSV rows=69 active=11
+5467.600 COMPLETE_OUTPUT part=59
+5520.000 REGISTER part=70 name=Lathe Comp 1 owner=Conveyor
+5524.400 HEARTBEAT records=70 active=11 components=33
+5524.400 CSV rows=70 active=11
+5556.400 COMPLETE_OUTPUT part=60
+5584.400 HEARTBEAT records=70 active=10 components=32
+5584.400 CSV rows=70 active=10
+5600.000 REGISTER part=71 name=Lathe Comp 1 owner=Conveyor
+5644.400 HEARTBEAT records=71 active=11 components=33
+5644.400 CSV rows=71 active=11
+5645.400 COMPLETE_OUTPUT part=61
+5680.000 REGISTER part=72 name=Lathe Comp 1 owner=Conveyor
+5704.400 HEARTBEAT records=72 active=11 components=33
+5704.400 CSV rows=72 active=11
+5734.300 COMPLETE_OUTPUT part=62
+5760.000 REGISTER part=73 name=Lathe Comp 1 owner=Conveyor
+5764.400 HEARTBEAT records=73 active=11 components=33
+5764.400 CSV rows=73 active=11
+5823.300 COMPLETE_OUTPUT part=63
+5824.400 HEARTBEAT records=73 active=10 components=33
+5824.400 CSV rows=73 active=10
+5840.000 REGISTER part=74 name=Lathe Comp 1 owner=Conveyor
+5884.400 HEARTBEAT records=74 active=11 components=33
+5884.400 CSV rows=74 active=11
+5920.000 REGISTER part=75 name=Lathe Comp 1 owner=Conveyor
+5927.200 COMPLETE_OUTPUT part=64
+5944.400 HEARTBEAT records=75 active=11 components=33
+5944.400 CSV rows=75 active=11
+5997.900 COMPLETE_OUTPUT part=65
+6000.000 REGISTER part=76 name=Lathe Comp 1 owner=Conveyor
+6004.400 HEARTBEAT records=76 active=11 components=33
+6004.400 CSV rows=76 active=11
+6064.400 HEARTBEAT records=76 active=11 components=33
+6064.400 CSV rows=76 active=11
+6080.000 REGISTER part=77 name=Lathe Comp 1 owner=Conveyor
+6086.900 COMPLETE_OUTPUT part=66
+6124.400 HEARTBEAT records=77 active=11 components=33
+6124.400 CSV rows=77 active=11
+6160.000 REGISTER part=78 name=Lathe Comp 1 owner=Conveyor
+6175.800 COMPLETE_OUTPUT part=67
+6184.400 HEARTBEAT records=78 active=11 components=33
+6184.400 CSV rows=78 active=11
+6240.000 REGISTER part=79 name=Lathe Comp 1 owner=Conveyor
+6244.400 HEARTBEAT records=79 active=12 components=34
+6244.400 CSV rows=79 active=12
+6264.800 COMPLETE_OUTPUT part=68
+6304.400 HEARTBEAT records=79 active=11 components=33
+6304.400 CSV rows=79 active=11
+6320.000 REGISTER part=80 name=Lathe Comp 1 owner=Conveyor
+6353.800 COMPLETE_OUTPUT part=69
+6364.400 HEARTBEAT records=80 active=11 components=33
+6364.400 CSV rows=80 active=11
+6400.000 REGISTER part=81 name=Lathe Comp 1 owner=Conveyor
+6424.400 HEARTBEAT records=81 active=12 components=34
+6424.400 CSV rows=81 active=12
+6442.800 COMPLETE_OUTPUT part=70
+6480.000 REGISTER part=82 name=Lathe Comp 1 owner=Conveyor
+6484.400 HEARTBEAT records=82 active=12 components=34
+6484.400 CSV rows=82 active=12
+6531.700 COMPLETE_OUTPUT part=71
+6544.400 HEARTBEAT records=82 active=11 components=33
+6544.400 CSV rows=82 active=11
+6560.000 REGISTER part=83 name=Lathe Comp 1 owner=Conveyor
+6604.400 HEARTBEAT records=83 active=12 components=34
+6604.400 CSV rows=83 active=12
+6620.700 COMPLETE_OUTPUT part=72
+6640.000 REGISTER part=84 name=Lathe Comp 1 owner=Conveyor
+6664.400 HEARTBEAT records=84 active=12 components=34
+6664.400 CSV rows=84 active=12
+6709.700 COMPLETE_OUTPUT part=73
+6720.000 REGISTER part=85 name=Lathe Comp 1 owner=Conveyor
+6724.400 HEARTBEAT records=85 active=12 components=34
+6724.400 CSV rows=85 active=12
+6784.400 HEARTBEAT records=85 active=12 components=34
+6784.400 CSV rows=85 active=12
+6798.700 COMPLETE_OUTPUT part=74
+6800.000 REGISTER part=86 name=Lathe Comp 1 owner=Conveyor
+6844.400 HEARTBEAT records=86 active=12 components=34
+6844.400 CSV rows=86 active=12
+6880.000 REGISTER part=87 name=Lathe Comp 1 owner=Conveyor
+6887.600 COMPLETE_OUTPUT part=75
+6904.400 HEARTBEAT records=87 active=12 components=34
+6904.400 CSV rows=87 active=12
+6960.000 REGISTER part=88 name=Lathe Comp 1 owner=Conveyor
+6964.400 HEARTBEAT records=88 active=13 components=35
+6964.400 CSV rows=88 active=13
+6976.600 COMPLETE_OUTPUT part=76
+7024.400 HEARTBEAT records=88 active=12 components=34
+7024.400 CSV rows=88 active=12
+7040.000 REGISTER part=89 name=Lathe Comp 1 owner=Conveyor
+7065.600 COMPLETE_OUTPUT part=77
+7084.400 HEARTBEAT records=89 active=12 components=34
+7084.400 CSV rows=89 active=12
+7120.000 REGISTER part=90 name=Lathe Comp 1 owner=Conveyor
+7144.400 HEARTBEAT records=90 active=13 components=35
+7144.400 CSV rows=90 active=13
+7169.500 COMPLETE_OUTPUT part=78
+7200.000 REGISTER part=91 name=Lathe Comp 1 owner=Conveyor
+7204.400 HEARTBEAT records=91 active=13 components=35
+7204.400 CSV rows=91 active=13
+7240.000 COMPLETE_OUTPUT part=79
+7264.400 HEARTBEAT records=91 active=12 components=34
+7264.400 CSV rows=91 active=12
+7280.000 REGISTER part=92 name=Lathe Comp 1 owner=Conveyor
+7324.400 HEARTBEAT records=92 active=13 components=35
+7324.400 CSV rows=92 active=13
+7329.400 COMPLETE_OUTPUT part=80
+7360.000 REGISTER part=93 name=Lathe Comp 1 owner=Conveyor
+7384.400 HEARTBEAT records=93 active=13 components=35
+7384.400 CSV rows=93 active=13
+7398.200 COMPLETE_OUTPUT part=81
+7440.000 REGISTER part=94 name=Lathe Comp 1 owner=Conveyor
+7444.400 HEARTBEAT records=94 active=13 components=35
+7444.400 CSV rows=94 active=13
+7470.800 COMPLETE_OUTPUT part=82
+7504.400 HEARTBEAT records=94 active=12 components=34
+7504.400 CSV rows=94 active=12
+7520.000 REGISTER part=95 name=Lathe Comp 1 owner=Conveyor
+7559.400 COMPLETE_OUTPUT part=83
+7564.400 HEARTBEAT records=95 active=12 components=34
+7564.400 CSV rows=95 active=12
+7600.000 REGISTER part=96 name=Lathe Comp 1 owner=Conveyor
+7624.400 HEARTBEAT records=96 active=13 components=35
+7624.400 CSV rows=96 active=13
+7651.400 COMPLETE_OUTPUT part=84
+7680.000 REGISTER part=97 name=Lathe Comp 1 owner=Conveyor
+7684.400 HEARTBEAT records=97 active=13 components=35
+7684.400 CSV rows=97 active=13
+7740.000 COMPLETE_OUTPUT part=85
+7744.400 HEARTBEAT records=97 active=12 components=34
+7744.400 CSV rows=97 active=12
+7760.000 REGISTER part=98 name=Lathe Comp 1 owner=Conveyor
+7804.400 HEARTBEAT records=98 active=13 components=35
+7804.400 CSV rows=98 active=13
+7828.500 COMPLETE_OUTPUT part=86
+7840.000 REGISTER part=99 name=Lathe Comp 1 owner=Conveyor
+7864.400 HEARTBEAT records=99 active=13 components=35
+7864.400 CSV rows=99 active=13
+7917.000 COMPLETE_OUTPUT part=87
+7920.000 REGISTER part=100 name=Lathe Comp 1 owner=Conveyor
+7924.400 HEARTBEAT records=100 active=13 components=35
+7924.400 CSV rows=100 active=13
+7984.400 HEARTBEAT records=100 active=13 components=35
+7984.400 CSV rows=100 active=13
+8000.000 REGISTER part=101 name=Lathe Comp 1 owner=Conveyor
+8044.400 HEARTBEAT records=101 active=14 components=36
+8044.400 CSV rows=101 active=14
+8055.300 COMPLETE_OUTPUT part=88
+8080.000 REGISTER part=102 name=Lathe Comp 1 owner=Conveyor
+8090.000 CSV rows=102 active=14

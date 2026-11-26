@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-16"?>
+<source>
+	<path>Ведущий диск с пальцем.m3d</path>
+	<embPath/>
+	<3d_geom>940968178</3d_geom>
+	<3d_mixData>3375098318</3d_mixData>
+	<3d_mark>3375098318</3d_mark>
+	<spc>4294967295</spc>
+	<rprt>4086660205</rprt>
+	<rought>0</rought>
+	<disassembled>0</disassembled>
+	<layers>3231782517</layers>
+</source>
+<source>
+	<path>Мальтийский механизм.m3d</path>
+	<embPath/>
+	<3d_geom>751601993</3d_geom>
+	<3d_mixData>3375098318</3d_mixData>
+	<3d_mark>4220855415</3d_mark>
+	<spc>4294967295</spc>
+	<rprt>1701466323</rprt>
+	<rought>0</rought>
+	<disassembled>0</disassembled>
+	<layers>3231782517</layers>
+</source>
+<source>
+	<path>плашка под детали.m3d</path>
+	<embPath/>
+	<3d_geom>662215912</3d_geom>
+	<3d_mixData>3004915172</3d_mixData>
+	<3d_mark>4220855415</3d_mark>
+	<spc>4294967295</spc>
+	<rprt>1797558669</rprt>
+	<rought>0</rought>
+	<disassembled>0</disassembled>
+	<layers>3231782517</layers>
+</source>

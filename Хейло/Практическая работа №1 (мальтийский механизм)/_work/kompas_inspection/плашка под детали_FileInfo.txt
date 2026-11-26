@@ -1,0 +1,15 @@
+[FileInfo]
+AppName=КОМПАС-3D v24 Учебная версия
+AppVersion=KOMPAS_24.0
+BuildNum=2800_revK_1_revM_118079
+AppPlatform=x64
+MathFileVersion=0x18000002
+AppFileVersion=0x1800003c
+AppFullVersion=24.0.1.2800
+FileTypeName=Kompas.m3d
+FileType=4
+CreateAppVersion=0x1800003c
+CreateData=22.09.2026 12:06:21
+ModifyData=22.09.2026 12:06:21
+AutoSave=false
+CheckSum=CRC32

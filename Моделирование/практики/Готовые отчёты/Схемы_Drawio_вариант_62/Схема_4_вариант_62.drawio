@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io" version="26" type="device">
+  <diagram id="practice62_0" name="ПР7 Марковская модель">
+    <mxGraphModel dx="1700" dy="540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="540" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="background" value="" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;fillColor=#ffffff;strokeColor=none;locked=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1700" height="540" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2" value="S2" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;ellipse;aspect=fixed;fillColor=#ffffff;fontSize=44;" vertex="1" parent="1">
+          <mxGeometry x="135" y="165" width="210" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2_label" value="2 исправны" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=32;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="70" y="430" width="340" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1" value="S1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;ellipse;aspect=fixed;fillColor=#ffffff;fontSize=44;" vertex="1" parent="1">
+          <mxGeometry x="745" y="165" width="210" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1_label" value="1 исправна" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=32;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="680" y="430" width="340" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="S0" value="S0" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;ellipse;aspect=fixed;fillColor=#ffffff;fontSize=44;" vertex="1" parent="1">
+          <mxGeometry x="1355" y="165" width="210" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="S0_label" value="0 исправных" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=32;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="430" width="340" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="fail0" value="" source="S2" target="S1" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=0.85;exitY=0.15;entryX=0.15;entryY=0.15;edgeStyle=none;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="115"/>
+              <mxPoint x="680" y="115"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repair0" value="" source="S1" target="S2" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=0.15;exitY=0.85;entryX=0.85;entryY=0.85;edgeStyle=none;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="400"/>
+              <mxPoint x="410" y="400"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ftext0" value="2λ = 0,00648 1/ч" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=31;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="30" width="370" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="rtext0" value="μ = 0,142 1/ч" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=31;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="405" width="370" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="fail1" value="" source="S1" target="S0" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=0.85;exitY=0.15;entryX=0.15;entryY=0.15;edgeStyle=none;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="115"/>
+              <mxPoint x="1290" y="115"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repair1" value="" source="S0" target="S1" edge="1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;startArrow=none;rounded=0;labelBackgroundColor=#ffffff;exitX=0.15;exitY=0.85;entryX=0.85;entryY=0.85;edgeStyle=none;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1290" y="400"/>
+              <mxPoint x="1020" y="400"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ftext1" value="λ = 0,00324 1/ч" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=31;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="970" y="30" width="370" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="rtext1" value="2μ = 0,284 1/ч" style="html=0;whiteSpace=wrap;fontFamily=Times New Roman;fontSize=32;fontColor=#000000;strokeColor=#000000;strokeWidth=2;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=31;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="970" y="405" width="370" height="60" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

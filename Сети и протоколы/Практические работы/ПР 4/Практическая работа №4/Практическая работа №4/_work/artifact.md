@@ -1,0 +1,3 @@
+Reference: C:\учеба\5 семестр\(ПСП) Промышленные сети и протоколы\Практики\Практическая работа №3\Отчет по практической работе №3.docx
+SHA256 7221bd458f2af20b1956ffe67ee71c319eedd2065e20afe473746f17d1ebeb66
+Title preserved verbatim except work number. A4 margins 30/15/20/20 mm inherited, body TNR14 justified 1.5 with 1.25cm indent; source headings TNR16 bold; captions TNR12 bold centered. Same first-page template with tables and coat of arms. Body slots replaced: objective, three assigned tasks, project configuration, tag configuration, two reading checks and conclusion. Five original PNGs retained. All source opaque parts preserved; only body, image relationships and image content types may change.

@@ -1,0 +1,3 @@
+Reference: C:\учеба\5 семестр\(МТС) Моделирование технологических систем\Практики\Практическая работа №6\Практическая работа №6.docx
+SHA256: 778ff396af443341b5a9d1142523aa4522c129b4503c035f170c12e135e19b05
+Title page uses all original XML elements and package parts, only discipline and work number replaced. Source A4 margins 30/15/20/20 mm, TNR14 body 1.5 spacing and 1.25 cm indent. Source numbered headings TNR16 bold. Report content and nine images retained, captions bold per user rules with sequential source numbering. Reference render style-ref-1.png and style-ref-2.png. All package parts preserved except document and image relationships; new image parts added.

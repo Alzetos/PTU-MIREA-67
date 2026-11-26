@@ -1,0 +1,47 @@
+[
+  {
+    "length": 150,
+    "total": 387,
+    "done": 382,
+    "left": 5,
+    "mean_cycle": 397.2657068062827,
+    "avg_wip": 5.3065625,
+    "filename": "LR7_run_20261103_223509.csv"
+  },
+  {
+    "length": 300,
+    "total": 390,
+    "done": 383,
+    "left": 7,
+    "mean_cycle": 468.77049608355094,
+    "avg_wip": 6.291027777777778,
+    "filename": "LR7_run_20261103_224049.csv"
+  },
+  {
+    "length": 600,
+    "total": 393,
+    "done": 384,
+    "left": 9,
+    "mean_cycle": 610.2223958333333,
+    "avg_wip": 8.236809027777777,
+    "filename": "LR7_run_20261103_224517.csv"
+  },
+  {
+    "length": 1200,
+    "total": 396,
+    "done": 384,
+    "left": 12,
+    "mean_cycle": 819.87734375,
+    "avg_wip": 11.112868055555555,
+    "filename": "LR7_run_20261103_224949.csv"
+  },
+  {
+    "length": 2400,
+    "total": 403,
+    "done": 384,
+    "left": 19,
+    "mean_cycle": 1288.0611979166667,
+    "avg_wip": 17.631975694444446,
+    "filename": "LR7_run_20261103_225515.csv"
+  }
+]

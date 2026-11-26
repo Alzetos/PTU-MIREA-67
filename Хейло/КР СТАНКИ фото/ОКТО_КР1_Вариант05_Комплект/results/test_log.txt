@@ -1,0 +1,47 @@
+test_01_takt (__main__.SystemTests.test_01_takt) ... ok
+test_02_force_total (__main__.SystemTests.test_02_force_total) ... ok
+test_03_force_jaw (__main__.SystemTests.test_03_force_jaw) ... ok
+test_04_dynamic_force (__main__.SystemTests.test_04_dynamic_force) ... ok
+test_05_zero_offset (__main__.SystemTests.test_05_zero_offset) ... ok
+test_06_no_overlap (__main__.SystemTests.test_06_no_overlap) ... ok
+test_07_containment (__main__.SystemTests.test_07_containment) ... ok
+test_08_symmetry (__main__.SystemTests.test_08_symmetry) ... ok
+test_09_root (__main__.SystemTests.test_09_root) ... ok
+test_10_substitution (__main__.SystemTests.test_10_substitution) ... ok
+test_11_integral (__main__.SystemTests.test_11_integral) ... ok
+test_12_equal_selected (__main__.SystemTests.test_12_equal_selected) ... ok
+test_13_uncertainty (__main__.SystemTests.test_13_uncertainty) ... ok
+test_14_incompatible (__main__.SystemTests.test_14_incompatible) ... ok
+test_15_interval_grid (__main__.SystemTests.test_15_interval_grid) ... ok
+test_16_unsupported_interval (__main__.SystemTests.test_16_unsupported_interval) ... ok
+test_17_bad_radius (__main__.SystemTests.test_17_bad_radius) ... ok
+test_18_both_load_banks (__main__.SystemTests.test_18_both_load_banks) ... ok
+test_19_return (__main__.SystemTests.test_19_return) ... ok
+test_20_robot_envelope (__main__.SystemTests.test_20_robot_envelope) ... ok
+test_21_wash (__main__.SystemTests.test_21_wash) ... ok
+test_22_contact (__main__.SystemTests.test_22_contact) ... ok
+test_23_dry (__main__.SystemTests.test_23_dry) ... ok
+test_24_cassette_count (__main__.SystemTests.test_24_cassette_count) ... ok
+test_25_long_contact (__main__.SystemTests.test_25_long_contact) ... ok
+test_26_small_bath (__main__.SystemTests.test_26_small_bath) ... ok
+test_27_cooling (__main__.SystemTests.test_27_cooling) ... ok
+test_28_full_shift (__main__.SystemTests.test_28_full_shift) ... ok
+test_29_minimum_availability (__main__.SystemTests.test_29_minimum_availability) ... ok
+test_30_cut_permits (__main__.SystemTests.test_30_cut_permits) ... ok
+test_31_each_failed_permit (__main__.SystemTests.test_31_each_failed_permit) ... ok
+test_32_knife_left (__main__.SystemTests.test_32_knife_left) ... ok
+test_33_knife_right (__main__.SystemTests.test_33_knife_right) ... ok
+test_34_emergency (__main__.SystemTests.test_34_emergency) ... ok
+test_35_move_ready (__main__.SystemTests.test_35_move_ready) ... ok
+test_36_no_pair (__main__.SystemTests.test_36_no_pair) ... ok
+test_37_reserve_no_duplicate (__main__.SystemTests.test_37_reserve_no_duplicate) ... ok
+test_38_expired (__main__.SystemTests.test_38_expired) ... ok
+test_39_fifo (__main__.SystemTests.test_39_fifo) ... ok
+test_40_bad_cycle (__main__.SystemTests.test_40_bad_cycle) ... ok
+test_41_shuttle (__main__.SystemTests.test_41_shuttle) ... ok
+test_42_cooling_latency (__main__.SystemTests.test_42_cooling_latency) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.224s
+
+OK

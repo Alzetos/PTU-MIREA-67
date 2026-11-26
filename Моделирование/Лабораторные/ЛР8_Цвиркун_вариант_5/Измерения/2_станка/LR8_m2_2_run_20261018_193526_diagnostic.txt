@@ -1,0 +1,3029 @@
+0.000 START version=5 components=21
+0.000 CSV rows=0 active=0
+0.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+0.000 RUN loop entered
+0.100 REGISTER part=1 name=Lathe Comp 1 owner=Conveyor
+59.000 HEARTBEAT records=1 active=1 components=22
+59.000 CSV rows=1 active=1
+59.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+119.100 HEARTBEAT records=1 active=1 components=22
+119.100 CSV rows=1 active=1
+119.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+179.200 HEARTBEAT records=1 active=1 components=22
+179.200 CSV rows=1 active=1
+179.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+239.300 HEARTBEAT records=1 active=1 components=22
+239.300 CSV rows=1 active=1
+239.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+299.300 HEARTBEAT records=1 active=1 components=22
+299.300 CSV rows=1 active=1
+299.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+359.300 HEARTBEAT records=1 active=1 components=22
+359.300 CSV rows=1 active=1
+359.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+400.000 REGISTER part=2 name=Lathe Comp 1 owner=Conveyor
+419.300 HEARTBEAT records=2 active=2 components=23
+419.300 CSV rows=2 active=2
+419.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+479.300 HEARTBEAT records=2 active=2 components=23
+479.300 CSV rows=2 active=2
+479.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+539.300 HEARTBEAT records=2 active=2 components=23
+539.300 CSV rows=2 active=2
+539.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+551.800 COMPLETE_OUTPUT part=1
+599.300 HEARTBEAT records=2 active=1 components=22
+599.300 CSV rows=2 active=1
+599.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+659.300 HEARTBEAT records=2 active=1 components=22
+659.300 CSV rows=2 active=1
+659.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+719.300 HEARTBEAT records=2 active=1 components=22
+719.300 CSV rows=2 active=1
+719.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+779.300 HEARTBEAT records=2 active=1 components=22
+779.300 CSV rows=2 active=1
+779.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+800.000 REGISTER part=3 name=Lathe Comp 1 owner=Conveyor
+839.300 HEARTBEAT records=3 active=2 components=23
+839.300 CSV rows=3 active=2
+839.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+899.300 HEARTBEAT records=3 active=2 components=23
+899.300 CSV rows=3 active=2
+899.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+959.300 HEARTBEAT records=3 active=2 components=23
+959.300 CSV rows=3 active=2
+959.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1019.300 HEARTBEAT records=3 active=2 components=23
+1019.300 CSV rows=3 active=2
+1019.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1079.400 HEARTBEAT records=3 active=2 components=23
+1079.400 CSV rows=3 active=2
+1079.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1139.500 HEARTBEAT records=3 active=2 components=23
+1139.500 CSV rows=3 active=2
+1139.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1199.600 HEARTBEAT records=3 active=2 components=23
+1199.600 CSV rows=3 active=2
+1199.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1200.000 REGISTER part=4 name=Lathe Comp 1 owner=Conveyor
+1259.700 HEARTBEAT records=4 active=3 components=24
+1259.700 CSV rows=4 active=3
+1259.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1319.800 HEARTBEAT records=4 active=3 components=24
+1319.800 CSV rows=4 active=3
+1319.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1358.600 COMPLETE_OUTPUT part=2
+1379.900 HEARTBEAT records=4 active=2 components=23
+1379.900 CSV rows=4 active=2
+1379.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1440.000 HEARTBEAT records=4 active=2 components=23
+1440.000 CSV rows=4 active=2
+1440.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1477.700 COMPLETE_OUTPUT part=3
+1500.100 HEARTBEAT records=4 active=1 components=22
+1500.100 CSV rows=4 active=1
+1500.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1560.200 HEARTBEAT records=4 active=1 components=22
+1560.200 CSV rows=4 active=1
+1560.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1600.100 REGISTER part=5 name=Lathe Comp 1 owner=Conveyor
+1620.300 HEARTBEAT records=5 active=2 components=23
+1620.300 CSV rows=5 active=2
+1620.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1680.400 HEARTBEAT records=5 active=2 components=23
+1680.400 CSV rows=5 active=2
+1680.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1740.500 HEARTBEAT records=5 active=2 components=23
+1740.500 CSV rows=5 active=2
+1740.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1800.600 HEARTBEAT records=5 active=2 components=23
+1800.600 CSV rows=5 active=2
+1800.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1860.700 HEARTBEAT records=5 active=2 components=23
+1860.700 CSV rows=5 active=2
+1860.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1911.200 COMPLETE_OUTPUT part=4
+1920.800 HEARTBEAT records=5 active=1 components=22
+1920.800 CSV rows=5 active=1
+1920.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+1980.900 HEARTBEAT records=5 active=1 components=22
+1980.900 CSV rows=5 active=1
+1980.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2000.100 REGISTER part=6 name=Lathe Comp 1 owner=Conveyor
+2041.000 HEARTBEAT records=6 active=2 components=23
+2041.000 CSV rows=6 active=2
+2041.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2101.100 HEARTBEAT records=6 active=2 components=23
+2101.100 CSV rows=6 active=2
+2101.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2161.200 HEARTBEAT records=6 active=2 components=23
+2161.200 CSV rows=6 active=2
+2161.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2221.300 HEARTBEAT records=6 active=2 components=23
+2221.300 CSV rows=6 active=2
+2221.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2281.400 HEARTBEAT records=6 active=2 components=23
+2281.400 CSV rows=6 active=2
+2281.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2341.500 HEARTBEAT records=6 active=2 components=23
+2341.500 CSV rows=6 active=2
+2341.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2400.100 REGISTER part=7 name=Lathe Comp 1 owner=Conveyor
+2401.600 HEARTBEAT records=7 active=3 components=24
+2401.600 CSV rows=7 active=3
+2401.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2447.300 COMPLETE_OUTPUT part=5
+2461.700 HEARTBEAT records=7 active=2 components=23
+2461.700 CSV rows=7 active=2
+2461.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2521.800 HEARTBEAT records=7 active=2 components=23
+2521.800 CSV rows=7 active=2
+2521.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2581.900 HEARTBEAT records=7 active=2 components=23
+2581.900 CSV rows=7 active=2
+2581.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2642.000 HEARTBEAT records=7 active=2 components=23
+2642.000 CSV rows=7 active=2
+2642.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2702.100 HEARTBEAT records=7 active=2 components=23
+2702.100 CSV rows=7 active=2
+2702.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2733.600 COMPLETE_OUTPUT part=6
+2762.200 HEARTBEAT records=7 active=1 components=22
+2762.200 CSV rows=7 active=1
+2762.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2800.100 REGISTER part=8 name=Lathe Comp 1 owner=Conveyor
+2822.300 HEARTBEAT records=8 active=2 components=23
+2822.300 CSV rows=8 active=2
+2822.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2882.400 HEARTBEAT records=8 active=2 components=23
+2882.400 CSV rows=8 active=2
+2882.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+2942.500 HEARTBEAT records=8 active=2 components=23
+2942.500 CSV rows=8 active=2
+2942.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3002.600 HEARTBEAT records=8 active=2 components=23
+3002.600 CSV rows=8 active=2
+3002.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3057.100 COMPLETE_OUTPUT part=7
+3062.700 HEARTBEAT records=8 active=1 components=22
+3062.700 CSV rows=8 active=1
+3062.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3122.800 HEARTBEAT records=8 active=1 components=22
+3122.800 CSV rows=8 active=1
+3122.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3182.900 HEARTBEAT records=8 active=1 components=22
+3182.900 CSV rows=8 active=1
+3182.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3200.100 REGISTER part=9 name=Lathe Comp 1 owner=Conveyor
+3243.000 HEARTBEAT records=9 active=2 components=23
+3243.000 CSV rows=9 active=2
+3243.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3303.100 HEARTBEAT records=9 active=2 components=23
+3303.100 CSV rows=9 active=2
+3303.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3363.200 HEARTBEAT records=9 active=2 components=23
+3363.200 CSV rows=9 active=2
+3363.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3423.300 HEARTBEAT records=9 active=2 components=23
+3423.300 CSV rows=9 active=2
+3423.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3483.400 HEARTBEAT records=9 active=2 components=23
+3483.400 CSV rows=9 active=2
+3483.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3543.500 HEARTBEAT records=9 active=2 components=23
+3543.500 CSV rows=9 active=2
+3543.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3600.100 REGISTER part=10 name=Lathe Comp 1 owner=Conveyor
+3603.600 HEARTBEAT records=10 active=3 components=24
+3603.600 CSV rows=10 active=3
+3603.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3663.700 HEARTBEAT records=10 active=3 components=24
+3663.700 CSV rows=10 active=3
+3663.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3691.800 COMPLETE_OUTPUT part=8
+3723.800 HEARTBEAT records=10 active=2 components=23
+3723.800 CSV rows=10 active=2
+3723.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3783.900 HEARTBEAT records=10 active=2 components=23
+3783.900 CSV rows=10 active=2
+3783.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3844.000 HEARTBEAT records=10 active=2 components=23
+3844.000 CSV rows=10 active=2
+3844.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3877.300 COMPLETE_OUTPUT part=9
+3904.100 HEARTBEAT records=10 active=1 components=22
+3904.100 CSV rows=10 active=1
+3904.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+3964.200 HEARTBEAT records=10 active=1 components=22
+3964.200 CSV rows=10 active=1
+3964.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4000.100 REGISTER part=11 name=Lathe Comp 1 owner=Conveyor
+4024.300 HEARTBEAT records=11 active=2 components=23
+4024.300 CSV rows=11 active=2
+4024.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4084.400 HEARTBEAT records=11 active=2 components=23
+4084.400 CSV rows=11 active=2
+4084.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4144.400 HEARTBEAT records=11 active=2 components=23
+4144.400 CSV rows=11 active=2
+4144.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4204.400 HEARTBEAT records=11 active=2 components=23
+4204.400 CSV rows=11 active=2
+4204.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4264.400 HEARTBEAT records=11 active=2 components=23
+4264.400 CSV rows=11 active=2
+4264.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4324.400 HEARTBEAT records=11 active=2 components=23
+4324.400 CSV rows=11 active=2
+4324.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4384.400 HEARTBEAT records=11 active=2 components=23
+4384.400 CSV rows=11 active=2
+4384.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4400.100 REGISTER part=12 name=Lathe Comp 1 owner=Conveyor
+4407.700 COMPLETE_OUTPUT part=10
+4444.400 HEARTBEAT records=12 active=2 components=23
+4444.400 CSV rows=12 active=2
+4444.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4504.400 HEARTBEAT records=12 active=2 components=23
+4504.400 CSV rows=12 active=2
+4504.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4564.400 HEARTBEAT records=12 active=2 components=23
+4564.400 CSV rows=12 active=2
+4564.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4603.300 COMPLETE_OUTPUT part=11
+4624.400 HEARTBEAT records=12 active=1 components=22
+4624.400 CSV rows=12 active=1
+4624.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4684.400 HEARTBEAT records=12 active=1 components=22
+4684.400 CSV rows=12 active=1
+4684.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4744.400 HEARTBEAT records=12 active=1 components=22
+4744.400 CSV rows=12 active=1
+4744.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4800.100 REGISTER part=13 name=Lathe Comp 1 owner=Conveyor
+4804.400 HEARTBEAT records=13 active=2 components=23
+4804.400 CSV rows=13 active=2
+4804.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4864.400 HEARTBEAT records=13 active=2 components=23
+4864.400 CSV rows=13 active=2
+4864.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4924.400 HEARTBEAT records=13 active=2 components=23
+4924.400 CSV rows=13 active=2
+4924.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+4984.400 HEARTBEAT records=13 active=2 components=23
+4984.400 CSV rows=13 active=2
+4984.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5044.400 HEARTBEAT records=13 active=2 components=23
+5044.400 CSV rows=13 active=2
+5044.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5104.400 HEARTBEAT records=13 active=2 components=23
+5104.400 CSV rows=13 active=2
+5104.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5164.400 HEARTBEAT records=13 active=2 components=23
+5164.400 CSV rows=13 active=2
+5164.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5200.000 REGISTER part=14 name=Lathe Comp 1 owner=Conveyor
+5224.400 HEARTBEAT records=14 active=3 components=24
+5224.400 CSV rows=14 active=3
+5224.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5252.600 COMPLETE_OUTPUT part=12
+5284.400 HEARTBEAT records=14 active=2 components=23
+5284.400 CSV rows=14 active=2
+5284.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5344.400 HEARTBEAT records=14 active=2 components=23
+5344.400 CSV rows=14 active=2
+5344.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5394.500 COMPLETE_OUTPUT part=13
+5404.400 HEARTBEAT records=14 active=1 components=22
+5404.400 CSV rows=14 active=1
+5404.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5464.400 HEARTBEAT records=14 active=1 components=22
+5464.400 CSV rows=14 active=1
+5464.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5524.400 HEARTBEAT records=14 active=1 components=22
+5524.400 CSV rows=14 active=1
+5524.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5584.400 HEARTBEAT records=14 active=1 components=22
+5584.400 CSV rows=14 active=1
+5584.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5600.000 REGISTER part=15 name=Lathe Comp 1 owner=Conveyor
+5644.400 HEARTBEAT records=15 active=2 components=23
+5644.400 CSV rows=15 active=2
+5644.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5704.400 HEARTBEAT records=15 active=2 components=23
+5704.400 CSV rows=15 active=2
+5704.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5764.400 HEARTBEAT records=15 active=2 components=23
+5764.400 CSV rows=15 active=2
+5764.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5824.400 HEARTBEAT records=15 active=2 components=23
+5824.400 CSV rows=15 active=2
+5824.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5884.400 HEARTBEAT records=15 active=2 components=23
+5884.400 CSV rows=15 active=2
+5884.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5944.400 HEARTBEAT records=15 active=2 components=23
+5944.400 CSV rows=15 active=2
+5944.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+5952.100 COMPLETE_OUTPUT part=14
+6000.000 REGISTER part=16 name=Lathe Comp 1 owner=Conveyor
+6004.400 HEARTBEAT records=16 active=2 components=23
+6004.400 CSV rows=16 active=2
+6004.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6064.400 HEARTBEAT records=16 active=2 components=23
+6064.400 CSV rows=16 active=2
+6064.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6124.400 HEARTBEAT records=16 active=2 components=23
+6124.400 CSV rows=16 active=2
+6124.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6184.400 HEARTBEAT records=16 active=2 components=23
+6184.400 CSV rows=16 active=2
+6184.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6244.400 HEARTBEAT records=16 active=2 components=23
+6244.400 CSV rows=16 active=2
+6244.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6282.900 COMPLETE_OUTPUT part=15
+6304.400 HEARTBEAT records=16 active=1 components=22
+6304.400 CSV rows=16 active=1
+6304.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6364.400 HEARTBEAT records=16 active=1 components=22
+6364.400 CSV rows=16 active=1
+6364.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6400.000 REGISTER part=17 name=Lathe Comp 1 owner=Conveyor
+6424.400 HEARTBEAT records=17 active=2 components=23
+6424.400 CSV rows=17 active=2
+6424.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6484.400 HEARTBEAT records=17 active=2 components=23
+6484.400 CSV rows=17 active=2
+6484.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6544.400 HEARTBEAT records=17 active=2 components=23
+6544.400 CSV rows=17 active=2
+6544.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6604.400 HEARTBEAT records=17 active=2 components=23
+6604.400 CSV rows=17 active=2
+6604.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6656.800 COMPLETE_OUTPUT part=16
+6664.400 HEARTBEAT records=17 active=1 components=22
+6664.400 CSV rows=17 active=1
+6664.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6724.400 HEARTBEAT records=17 active=1 components=22
+6724.400 CSV rows=17 active=1
+6724.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6784.400 HEARTBEAT records=17 active=1 components=22
+6784.400 CSV rows=17 active=1
+6784.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6800.000 REGISTER part=18 name=Lathe Comp 1 owner=Conveyor
+6844.400 HEARTBEAT records=18 active=2 components=23
+6844.400 CSV rows=18 active=2
+6844.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6904.400 HEARTBEAT records=18 active=2 components=23
+6904.400 CSV rows=18 active=2
+6904.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+6964.400 HEARTBEAT records=18 active=2 components=23
+6964.400 CSV rows=18 active=2
+6964.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7024.400 HEARTBEAT records=18 active=2 components=23
+7024.400 CSV rows=18 active=2
+7024.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7084.400 HEARTBEAT records=18 active=2 components=23
+7084.400 CSV rows=18 active=2
+7084.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7144.400 HEARTBEAT records=18 active=2 components=23
+7144.400 CSV rows=18 active=2
+7144.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7180.200 COMPLETE_OUTPUT part=17
+7200.000 REGISTER part=19 name=Lathe Comp 1 owner=Conveyor
+7204.400 HEARTBEAT records=19 active=2 components=23
+7204.400 CSV rows=19 active=2
+7204.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7264.400 HEARTBEAT records=19 active=2 components=23
+7264.400 CSV rows=19 active=2
+7264.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7324.400 HEARTBEAT records=19 active=2 components=23
+7324.400 CSV rows=19 active=2
+7324.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7384.400 HEARTBEAT records=19 active=2 components=23
+7384.400 CSV rows=19 active=2
+7384.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7394.500 COMPLETE_OUTPUT part=18
+7444.400 HEARTBEAT records=19 active=1 components=22
+7444.400 CSV rows=19 active=1
+7444.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7504.400 HEARTBEAT records=19 active=1 components=22
+7504.400 CSV rows=19 active=1
+7504.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7564.400 HEARTBEAT records=19 active=1 components=22
+7564.400 CSV rows=19 active=1
+7564.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7600.000 REGISTER part=20 name=Lathe Comp 1 owner=Conveyor
+7624.400 HEARTBEAT records=20 active=2 components=23
+7624.400 CSV rows=20 active=2
+7624.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7684.400 HEARTBEAT records=20 active=2 components=23
+7684.400 CSV rows=20 active=2
+7684.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7744.400 HEARTBEAT records=20 active=2 components=23
+7744.400 CSV rows=20 active=2
+7744.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7804.400 HEARTBEAT records=20 active=2 components=23
+7804.400 CSV rows=20 active=2
+7804.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7864.400 HEARTBEAT records=20 active=2 components=23
+7864.400 CSV rows=20 active=2
+7864.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7867.100 COMPLETE_OUTPUT part=19
+7924.400 HEARTBEAT records=20 active=1 components=22
+7924.400 CSV rows=20 active=1
+7924.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+7984.400 HEARTBEAT records=20 active=1 components=22
+7984.400 CSV rows=20 active=1
+7984.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8000.000 REGISTER part=21 name=Lathe Comp 1 owner=Conveyor
+8044.400 HEARTBEAT records=21 active=2 components=23
+8044.400 CSV rows=21 active=2
+8044.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8104.400 HEARTBEAT records=21 active=2 components=23
+8104.400 CSV rows=21 active=2
+8104.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8164.400 HEARTBEAT records=21 active=2 components=23
+8164.400 CSV rows=21 active=2
+8164.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8224.400 HEARTBEAT records=21 active=2 components=23
+8224.400 CSV rows=21 active=2
+8224.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8243.300 COMPLETE_OUTPUT part=20
+8284.400 HEARTBEAT records=21 active=1 components=22
+8284.400 CSV rows=21 active=1
+8284.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8344.400 HEARTBEAT records=21 active=1 components=22
+8344.400 CSV rows=21 active=1
+8344.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8400.000 REGISTER part=22 name=Lathe Comp 1 owner=Conveyor
+8404.400 HEARTBEAT records=22 active=2 components=23
+8404.400 CSV rows=22 active=2
+8404.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8464.400 HEARTBEAT records=22 active=2 components=23
+8464.400 CSV rows=22 active=2
+8464.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8524.400 HEARTBEAT records=22 active=2 components=23
+8524.400 CSV rows=22 active=2
+8524.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8584.400 HEARTBEAT records=22 active=2 components=23
+8584.400 CSV rows=22 active=2
+8584.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8644.400 HEARTBEAT records=22 active=2 components=23
+8644.400 CSV rows=22 active=2
+8644.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8695.800 COMPLETE_OUTPUT part=21
+8704.400 HEARTBEAT records=22 active=1 components=22
+8704.400 CSV rows=22 active=1
+8704.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8764.400 HEARTBEAT records=22 active=1 components=22
+8764.400 CSV rows=22 active=1
+8764.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8800.000 REGISTER part=23 name=Lathe Comp 1 owner=Conveyor
+8824.400 HEARTBEAT records=23 active=2 components=23
+8824.400 CSV rows=23 active=2
+8824.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8884.400 HEARTBEAT records=23 active=2 components=23
+8884.400 CSV rows=23 active=2
+8884.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+8944.400 HEARTBEAT records=23 active=2 components=23
+8944.400 CSV rows=23 active=2
+8944.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9004.400 HEARTBEAT records=23 active=2 components=23
+9004.400 CSV rows=23 active=2
+9004.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9064.400 HEARTBEAT records=23 active=2 components=23
+9064.400 CSV rows=23 active=2
+9064.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9124.400 HEARTBEAT records=23 active=2 components=23
+9124.400 CSV rows=23 active=2
+9124.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9184.400 HEARTBEAT records=23 active=2 components=23
+9184.400 CSV rows=23 active=2
+9184.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9200.000 REGISTER part=24 name=Lathe Comp 1 owner=Conveyor
+9244.400 HEARTBEAT records=24 active=3 components=24
+9244.400 CSV rows=24 active=3
+9244.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9285.300 COMPLETE_OUTPUT part=22
+9304.400 HEARTBEAT records=24 active=2 components=23
+9304.400 CSV rows=24 active=2
+9304.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9364.400 HEARTBEAT records=24 active=2 components=23
+9364.400 CSV rows=24 active=2
+9364.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9407.500 COMPLETE_OUTPUT part=23
+9424.400 HEARTBEAT records=24 active=1 components=22
+9424.400 CSV rows=24 active=1
+9424.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9484.400 HEARTBEAT records=24 active=1 components=22
+9484.400 CSV rows=24 active=1
+9484.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9544.400 HEARTBEAT records=24 active=1 components=22
+9544.400 CSV rows=24 active=1
+9544.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9600.000 REGISTER part=25 name=Lathe Comp 1 owner=Conveyor
+9604.400 HEARTBEAT records=25 active=2 components=23
+9604.400 CSV rows=25 active=2
+9604.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9664.400 HEARTBEAT records=25 active=2 components=23
+9664.400 CSV rows=25 active=2
+9664.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9724.400 HEARTBEAT records=25 active=2 components=23
+9724.400 CSV rows=25 active=2
+9724.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9784.400 HEARTBEAT records=25 active=2 components=23
+9784.400 CSV rows=25 active=2
+9784.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9844.400 HEARTBEAT records=25 active=2 components=23
+9844.400 CSV rows=25 active=2
+9844.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9904.400 HEARTBEAT records=25 active=2 components=23
+9904.400 CSV rows=25 active=2
+9904.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+9964.400 HEARTBEAT records=25 active=2 components=23
+9964.400 CSV rows=25 active=2
+9964.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10000.000 REGISTER part=26 name=Lathe Comp 1 owner=Conveyor
+10024.400 HEARTBEAT records=26 active=3 components=24
+10024.400 CSV rows=26 active=3
+10024.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10084.400 HEARTBEAT records=26 active=3 components=24
+10084.400 CSV rows=26 active=3
+10084.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10126.600 COMPLETE_OUTPUT part=24
+10144.400 HEARTBEAT records=26 active=2 components=23
+10144.400 CSV rows=26 active=2
+10144.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10204.400 HEARTBEAT records=26 active=2 components=23
+10204.400 CSV rows=26 active=2
+10204.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10264.400 HEARTBEAT records=26 active=2 components=23
+10264.400 CSV rows=26 active=2
+10264.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10324.400 HEARTBEAT records=26 active=2 components=23
+10324.400 CSV rows=26 active=2
+10324.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10328.400 COMPLETE_OUTPUT part=25
+10384.400 HEARTBEAT records=26 active=1 components=22
+10384.400 CSV rows=26 active=1
+10384.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10400.000 REGISTER part=27 name=Lathe Comp 1 owner=Conveyor
+10444.400 HEARTBEAT records=27 active=2 components=23
+10444.400 CSV rows=27 active=2
+10444.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10504.400 HEARTBEAT records=27 active=2 components=23
+10504.400 CSV rows=27 active=2
+10504.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10564.400 HEARTBEAT records=27 active=2 components=23
+10564.400 CSV rows=27 active=2
+10564.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10624.400 HEARTBEAT records=27 active=2 components=23
+10624.400 CSV rows=27 active=2
+10624.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10684.400 HEARTBEAT records=27 active=2 components=23
+10684.400 CSV rows=27 active=2
+10684.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10744.400 HEARTBEAT records=27 active=2 components=23
+10744.400 CSV rows=27 active=2
+10744.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10766.500 COMPLETE_OUTPUT part=26
+10800.000 REGISTER part=28 name=Lathe Comp 1 owner=Conveyor
+10804.400 HEARTBEAT records=28 active=2 components=23
+10804.400 CSV rows=28 active=2
+10804.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10864.400 HEARTBEAT records=28 active=2 components=23
+10864.400 CSV rows=28 active=2
+10864.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10924.400 HEARTBEAT records=28 active=2 components=23
+10924.400 CSV rows=28 active=2
+10924.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+10984.400 HEARTBEAT records=28 active=2 components=23
+10984.400 CSV rows=28 active=2
+10984.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11044.400 HEARTBEAT records=28 active=2 components=23
+11044.400 CSV rows=28 active=2
+11044.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11049.400 COMPLETE_OUTPUT part=27
+11104.400 HEARTBEAT records=28 active=1 components=22
+11104.400 CSV rows=28 active=1
+11104.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11164.400 HEARTBEAT records=28 active=1 components=22
+11164.400 CSV rows=28 active=1
+11164.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11200.000 REGISTER part=29 name=Lathe Comp 1 owner=Conveyor
+11224.400 HEARTBEAT records=29 active=2 components=23
+11224.400 CSV rows=29 active=2
+11224.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11284.400 HEARTBEAT records=29 active=2 components=23
+11284.400 CSV rows=29 active=2
+11284.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11344.400 HEARTBEAT records=29 active=2 components=23
+11344.400 CSV rows=29 active=2
+11344.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11404.400 HEARTBEAT records=29 active=2 components=23
+11404.400 CSV rows=29 active=2
+11404.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11464.400 HEARTBEAT records=29 active=2 components=23
+11464.400 CSV rows=29 active=2
+11464.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11517.900 COMPLETE_OUTPUT part=28
+11524.400 HEARTBEAT records=29 active=1 components=22
+11524.400 CSV rows=29 active=1
+11524.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11584.400 HEARTBEAT records=29 active=1 components=22
+11584.400 CSV rows=29 active=1
+11584.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11600.000 REGISTER part=30 name=Lathe Comp 1 owner=Conveyor
+11644.400 HEARTBEAT records=30 active=2 components=23
+11644.400 CSV rows=30 active=2
+11644.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11704.400 HEARTBEAT records=30 active=2 components=23
+11704.400 CSV rows=30 active=2
+11704.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11764.400 HEARTBEAT records=30 active=2 components=23
+11764.400 CSV rows=30 active=2
+11764.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11824.400 HEARTBEAT records=30 active=2 components=23
+11824.400 CSV rows=30 active=2
+11824.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11884.400 HEARTBEAT records=30 active=2 components=23
+11884.400 CSV rows=30 active=2
+11884.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+11898.400 COMPLETE_OUTPUT part=29
+11944.400 HEARTBEAT records=30 active=1 components=22
+11944.400 CSV rows=30 active=1
+11944.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12000.000 REGISTER part=31 name=Lathe Comp 1 owner=Conveyor
+12004.400 HEARTBEAT records=31 active=2 components=23
+12004.400 CSV rows=31 active=2
+12004.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12064.400 HEARTBEAT records=31 active=2 components=23
+12064.400 CSV rows=31 active=2
+12064.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12124.400 HEARTBEAT records=31 active=2 components=23
+12124.400 CSV rows=31 active=2
+12124.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12184.400 HEARTBEAT records=31 active=2 components=23
+12184.400 CSV rows=31 active=2
+12184.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12244.400 HEARTBEAT records=31 active=2 components=23
+12244.400 CSV rows=31 active=2
+12244.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12304.400 HEARTBEAT records=31 active=2 components=23
+12304.400 CSV rows=31 active=2
+12304.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12364.400 HEARTBEAT records=31 active=2 components=23
+12364.400 CSV rows=31 active=2
+12364.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12385.600 COMPLETE_OUTPUT part=30
+12400.000 REGISTER part=32 name=Lathe Comp 1 owner=Conveyor
+12424.400 HEARTBEAT records=32 active=2 components=23
+12424.400 CSV rows=32 active=2
+12424.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12484.400 HEARTBEAT records=32 active=2 components=23
+12484.400 CSV rows=32 active=2
+12484.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12544.400 HEARTBEAT records=32 active=2 components=23
+12544.400 CSV rows=32 active=2
+12544.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12604.400 HEARTBEAT records=32 active=2 components=23
+12604.400 CSV rows=32 active=2
+12604.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12615.500 COMPLETE_OUTPUT part=31
+12664.400 HEARTBEAT records=32 active=1 components=22
+12664.400 CSV rows=32 active=1
+12664.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12724.400 HEARTBEAT records=32 active=1 components=22
+12724.400 CSV rows=32 active=1
+12724.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12784.400 HEARTBEAT records=32 active=1 components=22
+12784.400 CSV rows=32 active=1
+12784.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12800.000 REGISTER part=33 name=Lathe Comp 1 owner=Conveyor
+12844.400 HEARTBEAT records=33 active=2 components=23
+12844.400 CSV rows=33 active=2
+12844.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12904.400 HEARTBEAT records=33 active=2 components=23
+12904.400 CSV rows=33 active=2
+12904.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+12964.400 HEARTBEAT records=33 active=2 components=23
+12964.400 CSV rows=33 active=2
+12964.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13024.400 HEARTBEAT records=33 active=2 components=23
+13024.400 CSV rows=33 active=2
+13024.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13084.400 HEARTBEAT records=33 active=2 components=23
+13084.400 CSV rows=33 active=2
+13084.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13144.400 HEARTBEAT records=33 active=2 components=23
+13144.400 CSV rows=33 active=2
+13144.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13200.000 REGISTER part=34 name=Lathe Comp 1 owner=Conveyor
+13204.400 HEARTBEAT records=34 active=3 components=24
+13204.400 CSV rows=34 active=3
+13204.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13254.400 COMPLETE_OUTPUT part=32
+13264.400 HEARTBEAT records=34 active=2 components=23
+13264.400 CSV rows=34 active=2
+13264.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13324.400 HEARTBEAT records=34 active=2 components=23
+13324.400 CSV rows=34 active=2
+13324.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13384.400 HEARTBEAT records=34 active=2 components=23
+13384.400 CSV rows=34 active=2
+13384.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13444.400 HEARTBEAT records=34 active=2 components=23
+13444.400 CSV rows=34 active=2
+13444.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13489.600 COMPLETE_OUTPUT part=33
+13504.400 HEARTBEAT records=34 active=1 components=22
+13504.400 CSV rows=34 active=1
+13504.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13564.400 HEARTBEAT records=34 active=1 components=22
+13564.400 CSV rows=34 active=1
+13564.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13600.000 REGISTER part=35 name=Lathe Comp 1 owner=Conveyor
+13624.400 HEARTBEAT records=35 active=2 components=23
+13624.400 CSV rows=35 active=2
+13624.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13684.400 HEARTBEAT records=35 active=2 components=23
+13684.400 CSV rows=35 active=2
+13684.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13744.400 HEARTBEAT records=35 active=2 components=23
+13744.400 CSV rows=35 active=2
+13744.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13804.400 HEARTBEAT records=35 active=2 components=23
+13804.400 CSV rows=35 active=2
+13804.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13864.400 HEARTBEAT records=35 active=2 components=23
+13864.400 CSV rows=35 active=2
+13864.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13897.700 COMPLETE_OUTPUT part=34
+13924.400 HEARTBEAT records=35 active=1 components=22
+13924.400 CSV rows=35 active=1
+13924.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+13984.400 HEARTBEAT records=35 active=1 components=22
+13984.400 CSV rows=35 active=1
+13984.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14000.000 REGISTER part=36 name=Lathe Comp 1 owner=Conveyor
+14044.400 HEARTBEAT records=36 active=2 components=23
+14044.400 CSV rows=36 active=2
+14044.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14104.400 HEARTBEAT records=36 active=2 components=23
+14104.400 CSV rows=36 active=2
+14104.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14164.400 HEARTBEAT records=36 active=2 components=23
+14164.400 CSV rows=36 active=2
+14164.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14224.400 HEARTBEAT records=36 active=2 components=23
+14224.400 CSV rows=36 active=2
+14224.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14284.400 HEARTBEAT records=36 active=2 components=23
+14284.400 CSV rows=36 active=2
+14284.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14338.300 COMPLETE_OUTPUT part=35
+14344.400 HEARTBEAT records=36 active=1 components=22
+14344.400 CSV rows=36 active=1
+14344.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14400.000 REGISTER part=37 name=Lathe Comp 1 owner=Conveyor
+14404.400 HEARTBEAT records=37 active=2 components=23
+14404.400 CSV rows=37 active=2
+14404.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14464.400 HEARTBEAT records=37 active=2 components=23
+14464.400 CSV rows=37 active=2
+14464.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14524.400 HEARTBEAT records=37 active=2 components=23
+14524.400 CSV rows=37 active=2
+14524.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14584.400 HEARTBEAT records=37 active=2 components=23
+14584.400 CSV rows=37 active=2
+14584.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14644.400 HEARTBEAT records=37 active=2 components=23
+14644.400 CSV rows=37 active=2
+14644.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14704.400 HEARTBEAT records=37 active=2 components=23
+14704.400 CSV rows=37 active=2
+14704.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14721.100 COMPLETE_OUTPUT part=36
+14764.400 HEARTBEAT records=37 active=1 components=22
+14764.400 CSV rows=37 active=1
+14764.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14800.000 REGISTER part=38 name=Lathe Comp 1 owner=Conveyor
+14824.400 HEARTBEAT records=38 active=2 components=23
+14824.400 CSV rows=38 active=2
+14824.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14884.400 HEARTBEAT records=38 active=2 components=23
+14884.400 CSV rows=38 active=2
+14884.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+14944.400 HEARTBEAT records=38 active=2 components=23
+14944.400 CSV rows=38 active=2
+14944.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15004.400 HEARTBEAT records=38 active=2 components=23
+15004.400 CSV rows=38 active=2
+15004.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15014.500 COMPLETE_OUTPUT part=37
+15064.400 HEARTBEAT records=38 active=1 components=22
+15064.400 CSV rows=38 active=1
+15064.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15124.400 HEARTBEAT records=38 active=1 components=22
+15124.400 CSV rows=38 active=1
+15124.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15184.400 HEARTBEAT records=38 active=1 components=22
+15184.400 CSV rows=38 active=1
+15184.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15200.000 REGISTER part=39 name=Lathe Comp 1 owner=Conveyor
+15244.400 HEARTBEAT records=39 active=2 components=23
+15244.400 CSV rows=39 active=2
+15244.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15304.400 HEARTBEAT records=39 active=2 components=23
+15304.400 CSV rows=39 active=2
+15304.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15364.400 HEARTBEAT records=39 active=2 components=23
+15364.400 CSV rows=39 active=2
+15364.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15424.400 HEARTBEAT records=39 active=2 components=23
+15424.400 CSV rows=39 active=2
+15424.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15484.400 HEARTBEAT records=39 active=2 components=23
+15484.400 CSV rows=39 active=2
+15484.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15544.400 HEARTBEAT records=39 active=2 components=23
+15544.400 CSV rows=39 active=2
+15544.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15554.000 COMPLETE_OUTPUT part=38
+15600.000 REGISTER part=40 name=Lathe Comp 1 owner=Conveyor
+15604.400 HEARTBEAT records=40 active=2 components=23
+15604.400 CSV rows=40 active=2
+15604.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15664.400 HEARTBEAT records=40 active=2 components=23
+15664.400 CSV rows=40 active=2
+15664.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15724.400 HEARTBEAT records=40 active=2 components=23
+15724.400 CSV rows=40 active=2
+15724.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15784.400 HEARTBEAT records=40 active=2 components=23
+15784.400 CSV rows=40 active=2
+15784.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15844.400 HEARTBEAT records=40 active=2 components=23
+15844.400 CSV rows=40 active=2
+15844.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15904.400 HEARTBEAT records=40 active=2 components=23
+15904.400 CSV rows=40 active=2
+15904.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15964.400 HEARTBEAT records=40 active=2 components=23
+15964.400 CSV rows=40 active=2
+15964.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+15976.200 COMPLETE_OUTPUT part=39
+16000.000 REGISTER part=41 name=Lathe Comp 1 owner=Conveyor
+16024.400 HEARTBEAT records=41 active=2 components=23
+16024.400 CSV rows=41 active=2
+16024.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16084.400 HEARTBEAT records=41 active=2 components=23
+16084.400 CSV rows=41 active=2
+16084.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16144.400 HEARTBEAT records=41 active=2 components=23
+16144.400 CSV rows=41 active=2
+16144.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16204.400 HEARTBEAT records=41 active=2 components=23
+16204.400 CSV rows=41 active=2
+16204.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16264.400 HEARTBEAT records=41 active=2 components=23
+16264.400 CSV rows=41 active=2
+16264.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16324.400 HEARTBEAT records=41 active=2 components=23
+16324.400 CSV rows=41 active=2
+16324.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16384.400 HEARTBEAT records=41 active=2 components=23
+16384.400 CSV rows=41 active=2
+16384.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16391.200 COMPLETE_OUTPUT part=40
+16400.000 REGISTER part=42 name=Lathe Comp 1 owner=Conveyor
+16444.500 HEARTBEAT records=42 active=2 components=23
+16444.500 CSV rows=42 active=2
+16444.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16504.600 HEARTBEAT records=42 active=2 components=23
+16504.600 CSV rows=42 active=2
+16504.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16564.700 HEARTBEAT records=42 active=2 components=23
+16564.700 CSV rows=42 active=2
+16564.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16598.500 COMPLETE_OUTPUT part=41
+16624.800 HEARTBEAT records=42 active=1 components=22
+16624.800 CSV rows=42 active=1
+16624.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16684.900 HEARTBEAT records=42 active=1 components=22
+16684.900 CSV rows=42 active=1
+16684.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16745.000 HEARTBEAT records=42 active=1 components=22
+16745.000 CSV rows=42 active=1
+16745.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16800.000 REGISTER part=43 name=Lathe Comp 1 owner=Conveyor
+16805.100 HEARTBEAT records=43 active=2 components=23
+16805.100 CSV rows=43 active=2
+16805.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16865.200 HEARTBEAT records=43 active=2 components=23
+16865.200 CSV rows=43 active=2
+16865.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16925.300 HEARTBEAT records=43 active=2 components=23
+16925.300 CSV rows=43 active=2
+16925.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+16985.400 HEARTBEAT records=43 active=2 components=23
+16985.400 CSV rows=43 active=2
+16985.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17045.500 HEARTBEAT records=43 active=2 components=23
+17045.500 CSV rows=43 active=2
+17045.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17079.700 COMPLETE_OUTPUT part=42
+17105.600 HEARTBEAT records=43 active=1 components=22
+17105.600 CSV rows=43 active=1
+17105.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17165.700 HEARTBEAT records=43 active=1 components=22
+17165.700 CSV rows=43 active=1
+17165.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17200.000 REGISTER part=44 name=Lathe Comp 1 owner=Conveyor
+17225.800 HEARTBEAT records=44 active=2 components=23
+17225.800 CSV rows=44 active=2
+17225.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17285.900 HEARTBEAT records=44 active=2 components=23
+17285.900 CSV rows=44 active=2
+17285.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17346.000 HEARTBEAT records=44 active=2 components=23
+17346.000 CSV rows=44 active=2
+17346.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17406.100 HEARTBEAT records=44 active=2 components=23
+17406.100 CSV rows=44 active=2
+17406.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17466.200 HEARTBEAT records=44 active=2 components=23
+17466.200 CSV rows=44 active=2
+17466.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17472.200 COMPLETE_OUTPUT part=43
+17526.300 HEARTBEAT records=44 active=1 components=22
+17526.300 CSV rows=44 active=1
+17526.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17586.400 HEARTBEAT records=44 active=1 components=22
+17586.400 CSV rows=44 active=1
+17586.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17600.000 REGISTER part=45 name=Lathe Comp 1 owner=Conveyor
+17646.500 HEARTBEAT records=45 active=2 components=23
+17646.500 CSV rows=45 active=2
+17646.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17706.600 HEARTBEAT records=45 active=2 components=23
+17706.600 CSV rows=45 active=2
+17706.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17766.700 HEARTBEAT records=45 active=2 components=23
+17766.700 CSV rows=45 active=2
+17766.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17826.800 HEARTBEAT records=45 active=2 components=23
+17826.800 CSV rows=45 active=2
+17826.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17886.900 HEARTBEAT records=45 active=2 components=23
+17886.900 CSV rows=45 active=2
+17886.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17947.000 HEARTBEAT records=45 active=2 components=23
+17947.000 CSV rows=45 active=2
+17947.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+17991.200 COMPLETE_OUTPUT part=44
+18000.000 REGISTER part=46 name=Lathe Comp 1 owner=Conveyor
+18007.100 HEARTBEAT records=46 active=2 components=23
+18007.100 CSV rows=46 active=2
+18007.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18067.200 HEARTBEAT records=46 active=2 components=23
+18067.200 CSV rows=46 active=2
+18067.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18127.300 HEARTBEAT records=46 active=2 components=23
+18127.300 CSV rows=46 active=2
+18127.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18187.400 HEARTBEAT records=46 active=2 components=23
+18187.400 CSV rows=46 active=2
+18187.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18221.000 COMPLETE_OUTPUT part=45
+18247.500 HEARTBEAT records=46 active=1 components=22
+18247.500 CSV rows=46 active=1
+18247.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18307.600 HEARTBEAT records=46 active=1 components=22
+18307.600 CSV rows=46 active=1
+18307.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18367.700 HEARTBEAT records=46 active=1 components=22
+18367.700 CSV rows=46 active=1
+18367.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18400.000 REGISTER part=47 name=Lathe Comp 1 owner=Conveyor
+18427.800 HEARTBEAT records=47 active=2 components=23
+18427.800 CSV rows=47 active=2
+18427.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18487.900 HEARTBEAT records=47 active=2 components=23
+18487.900 CSV rows=47 active=2
+18487.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18548.000 HEARTBEAT records=47 active=2 components=23
+18548.000 CSV rows=47 active=2
+18548.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18571.300 COMPLETE_OUTPUT part=46
+18608.100 HEARTBEAT records=47 active=1 components=22
+18608.100 CSV rows=47 active=1
+18608.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18668.200 HEARTBEAT records=47 active=1 components=22
+18668.200 CSV rows=47 active=1
+18668.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18728.300 HEARTBEAT records=47 active=1 components=22
+18728.300 CSV rows=47 active=1
+18728.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18788.400 HEARTBEAT records=47 active=1 components=22
+18788.400 CSV rows=47 active=1
+18788.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18800.000 REGISTER part=48 name=Lathe Comp 1 owner=Conveyor
+18848.500 HEARTBEAT records=48 active=2 components=23
+18848.500 CSV rows=48 active=2
+18848.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18908.600 HEARTBEAT records=48 active=2 components=23
+18908.600 CSV rows=48 active=2
+18908.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+18968.700 HEARTBEAT records=48 active=2 components=23
+18968.700 CSV rows=48 active=2
+18968.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19028.800 HEARTBEAT records=48 active=2 components=23
+19028.800 CSV rows=48 active=2
+19028.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19088.900 HEARTBEAT records=48 active=2 components=23
+19088.900 CSV rows=48 active=2
+19088.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19119.000 COMPLETE_OUTPUT part=47
+19149.000 HEARTBEAT records=48 active=1 components=22
+19149.000 CSV rows=48 active=1
+19149.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19200.000 REGISTER part=49 name=Lathe Comp 1 owner=Conveyor
+19209.100 HEARTBEAT records=49 active=2 components=23
+19209.100 CSV rows=49 active=2
+19209.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19269.200 HEARTBEAT records=49 active=2 components=23
+19269.200 CSV rows=49 active=2
+19269.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19329.300 HEARTBEAT records=49 active=2 components=23
+19329.300 CSV rows=49 active=2
+19329.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19389.400 HEARTBEAT records=49 active=2 components=23
+19389.400 CSV rows=49 active=2
+19389.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19449.500 HEARTBEAT records=49 active=2 components=23
+19449.500 CSV rows=49 active=2
+19449.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19500.000 COMPLETE_OUTPUT part=48
+19509.600 HEARTBEAT records=49 active=1 components=22
+19509.600 CSV rows=49 active=1
+19509.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19569.700 HEARTBEAT records=49 active=1 components=22
+19569.700 CSV rows=49 active=1
+19569.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19600.100 REGISTER part=50 name=Lathe Comp 1 owner=Conveyor
+19629.800 HEARTBEAT records=50 active=2 components=23
+19629.800 CSV rows=50 active=2
+19629.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19689.900 HEARTBEAT records=50 active=2 components=23
+19689.900 CSV rows=50 active=2
+19689.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19750.000 HEARTBEAT records=50 active=2 components=23
+19750.000 CSV rows=50 active=2
+19750.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19810.100 HEARTBEAT records=50 active=2 components=23
+19810.100 CSV rows=50 active=2
+19810.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19870.200 HEARTBEAT records=50 active=2 components=23
+19870.200 CSV rows=50 active=2
+19870.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19930.300 HEARTBEAT records=50 active=2 components=23
+19930.300 CSV rows=50 active=2
+19930.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+19990.400 HEARTBEAT records=50 active=2 components=23
+19990.400 CSV rows=50 active=2
+19990.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20000.100 REGISTER part=51 name=Lathe Comp 1 owner=Conveyor
+20010.400 COMPLETE_OUTPUT part=49
+20050.500 HEARTBEAT records=51 active=2 components=23
+20050.500 CSV rows=51 active=2
+20050.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20110.600 HEARTBEAT records=51 active=2 components=23
+20110.600 CSV rows=51 active=2
+20110.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20170.700 HEARTBEAT records=51 active=2 components=23
+20170.700 CSV rows=51 active=2
+20170.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20202.100 COMPLETE_OUTPUT part=50
+20230.800 HEARTBEAT records=51 active=1 components=22
+20230.800 CSV rows=51 active=1
+20230.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20290.900 HEARTBEAT records=51 active=1 components=22
+20290.900 CSV rows=51 active=1
+20290.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20351.000 HEARTBEAT records=51 active=1 components=22
+20351.000 CSV rows=51 active=1
+20351.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20400.100 REGISTER part=52 name=Lathe Comp 1 owner=Conveyor
+20411.100 HEARTBEAT records=52 active=2 components=23
+20411.100 CSV rows=52 active=2
+20411.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20471.200 HEARTBEAT records=52 active=2 components=23
+20471.200 CSV rows=52 active=2
+20471.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20531.300 HEARTBEAT records=52 active=2 components=23
+20531.300 CSV rows=52 active=2
+20531.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20591.400 HEARTBEAT records=52 active=2 components=23
+20591.400 CSV rows=52 active=2
+20591.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20651.500 HEARTBEAT records=52 active=2 components=23
+20651.500 CSV rows=52 active=2
+20651.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20711.600 HEARTBEAT records=52 active=2 components=23
+20711.600 CSV rows=52 active=2
+20711.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20771.700 HEARTBEAT records=52 active=2 components=23
+20771.700 CSV rows=52 active=2
+20771.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20792.800 COMPLETE_OUTPUT part=51
+20800.100 REGISTER part=53 name=Lathe Comp 1 owner=Conveyor
+20831.800 HEARTBEAT records=53 active=2 components=23
+20831.800 CSV rows=53 active=2
+20831.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20891.900 HEARTBEAT records=53 active=2 components=23
+20891.900 CSV rows=53 active=2
+20891.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+20952.000 HEARTBEAT records=53 active=2 components=23
+20952.000 CSV rows=53 active=2
+20952.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21012.100 HEARTBEAT records=53 active=2 components=23
+21012.100 CSV rows=53 active=2
+21012.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21072.200 HEARTBEAT records=53 active=2 components=23
+21072.200 CSV rows=53 active=2
+21072.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21096.000 COMPLETE_OUTPUT part=52
+21132.300 HEARTBEAT records=53 active=1 components=22
+21132.300 CSV rows=53 active=1
+21132.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21192.400 HEARTBEAT records=53 active=1 components=22
+21192.400 CSV rows=53 active=1
+21192.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21200.100 REGISTER part=54 name=Lathe Comp 1 owner=Conveyor
+21252.500 HEARTBEAT records=54 active=2 components=23
+21252.500 CSV rows=54 active=2
+21252.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21312.600 HEARTBEAT records=54 active=2 components=23
+21312.600 CSV rows=54 active=2
+21312.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21372.700 HEARTBEAT records=54 active=2 components=23
+21372.700 CSV rows=54 active=2
+21372.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21432.800 HEARTBEAT records=54 active=2 components=23
+21432.800 CSV rows=54 active=2
+21432.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21492.900 HEARTBEAT records=54 active=2 components=23
+21492.900 CSV rows=54 active=2
+21492.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21511.100 COMPLETE_OUTPUT part=53
+21553.000 HEARTBEAT records=54 active=1 components=22
+21553.000 CSV rows=54 active=1
+21553.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21600.100 REGISTER part=55 name=Lathe Comp 1 owner=Conveyor
+21613.100 HEARTBEAT records=55 active=2 components=23
+21613.100 CSV rows=55 active=2
+21613.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21673.200 HEARTBEAT records=55 active=2 components=23
+21673.200 CSV rows=55 active=2
+21673.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21733.300 HEARTBEAT records=55 active=2 components=23
+21733.300 CSV rows=55 active=2
+21733.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21793.400 HEARTBEAT records=55 active=2 components=23
+21793.400 CSV rows=55 active=2
+21793.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21853.500 HEARTBEAT records=55 active=2 components=23
+21853.500 CSV rows=55 active=2
+21853.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21913.600 HEARTBEAT records=55 active=2 components=23
+21913.600 CSV rows=55 active=2
+21913.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+21933.200 COMPLETE_OUTPUT part=54
+21973.700 HEARTBEAT records=55 active=1 components=22
+21973.700 CSV rows=55 active=1
+21973.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22000.100 REGISTER part=56 name=Lathe Comp 1 owner=Conveyor
+22033.800 HEARTBEAT records=56 active=2 components=23
+22033.800 CSV rows=56 active=2
+22033.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22093.900 HEARTBEAT records=56 active=2 components=23
+22093.900 CSV rows=56 active=2
+22093.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22154.000 HEARTBEAT records=56 active=2 components=23
+22154.000 CSV rows=56 active=2
+22154.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22206.900 COMPLETE_OUTPUT part=55
+22214.100 HEARTBEAT records=56 active=1 components=22
+22214.100 CSV rows=56 active=1
+22214.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22274.200 HEARTBEAT records=56 active=1 components=22
+22274.200 CSV rows=56 active=1
+22274.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22334.300 HEARTBEAT records=56 active=1 components=22
+22334.300 CSV rows=56 active=1
+22334.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22394.400 HEARTBEAT records=56 active=1 components=22
+22394.400 CSV rows=56 active=1
+22394.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22400.100 REGISTER part=57 name=Lathe Comp 1 owner=Conveyor
+22454.500 HEARTBEAT records=57 active=2 components=23
+22454.500 CSV rows=57 active=2
+22454.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22514.600 HEARTBEAT records=57 active=2 components=23
+22514.600 CSV rows=57 active=2
+22514.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22574.700 HEARTBEAT records=57 active=2 components=23
+22574.700 CSV rows=57 active=2
+22574.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22616.800 COMPLETE_OUTPUT part=56
+22634.800 HEARTBEAT records=57 active=1 components=22
+22634.800 CSV rows=57 active=1
+22634.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22694.900 HEARTBEAT records=57 active=1 components=22
+22694.900 CSV rows=57 active=1
+22694.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22755.000 HEARTBEAT records=57 active=1 components=22
+22755.000 CSV rows=57 active=1
+22755.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22800.100 REGISTER part=58 name=Lathe Comp 1 owner=Conveyor
+22815.100 HEARTBEAT records=58 active=2 components=23
+22815.100 CSV rows=58 active=2
+22815.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22875.200 HEARTBEAT records=58 active=2 components=23
+22875.200 CSV rows=58 active=2
+22875.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22935.300 HEARTBEAT records=58 active=2 components=23
+22935.300 CSV rows=58 active=2
+22935.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+22995.400 HEARTBEAT records=58 active=2 components=23
+22995.400 CSV rows=58 active=2
+22995.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23043.400 COMPLETE_OUTPUT part=57
+23055.500 HEARTBEAT records=58 active=1 components=22
+23055.500 CSV rows=58 active=1
+23055.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23115.600 HEARTBEAT records=58 active=1 components=22
+23115.600 CSV rows=58 active=1
+23115.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23175.700 HEARTBEAT records=58 active=1 components=22
+23175.700 CSV rows=58 active=1
+23175.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23200.100 REGISTER part=59 name=Lathe Comp 1 owner=Conveyor
+23235.800 HEARTBEAT records=59 active=2 components=23
+23235.800 CSV rows=59 active=2
+23235.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23295.900 HEARTBEAT records=59 active=2 components=23
+23295.900 CSV rows=59 active=2
+23295.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23356.000 HEARTBEAT records=59 active=2 components=23
+23356.000 CSV rows=59 active=2
+23356.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23416.100 HEARTBEAT records=59 active=2 components=23
+23416.100 CSV rows=59 active=2
+23416.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23445.100 COMPLETE_OUTPUT part=58
+23476.200 HEARTBEAT records=59 active=1 components=22
+23476.200 CSV rows=59 active=1
+23476.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23536.300 HEARTBEAT records=59 active=1 components=22
+23536.300 CSV rows=59 active=1
+23536.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23596.400 HEARTBEAT records=59 active=1 components=22
+23596.400 CSV rows=59 active=1
+23596.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23600.100 REGISTER part=60 name=Lathe Comp 1 owner=Conveyor
+23656.500 HEARTBEAT records=60 active=2 components=23
+23656.500 CSV rows=60 active=2
+23656.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23716.600 HEARTBEAT records=60 active=2 components=23
+23716.600 CSV rows=60 active=2
+23716.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23776.700 HEARTBEAT records=60 active=2 components=23
+23776.700 CSV rows=60 active=2
+23776.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23836.800 HEARTBEAT records=60 active=2 components=23
+23836.800 CSV rows=60 active=2
+23836.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23896.900 HEARTBEAT records=60 active=2 components=23
+23896.900 CSV rows=60 active=2
+23896.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+23940.100 COMPLETE_OUTPUT part=59
+23957.000 HEARTBEAT records=60 active=1 components=22
+23957.000 CSV rows=60 active=1
+23957.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24000.100 REGISTER part=61 name=Lathe Comp 1 owner=Conveyor
+24017.100 HEARTBEAT records=61 active=2 components=23
+24017.100 CSV rows=61 active=2
+24017.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24077.200 HEARTBEAT records=61 active=2 components=23
+24077.200 CSV rows=61 active=2
+24077.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24137.300 HEARTBEAT records=61 active=2 components=23
+24137.300 CSV rows=61 active=2
+24137.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24197.400 HEARTBEAT records=61 active=2 components=23
+24197.400 CSV rows=61 active=2
+24197.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24257.500 HEARTBEAT records=61 active=2 components=23
+24257.500 CSV rows=61 active=2
+24257.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24281.000 COMPLETE_OUTPUT part=60
+24317.600 HEARTBEAT records=61 active=1 components=22
+24317.600 CSV rows=61 active=1
+24317.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24377.700 HEARTBEAT records=61 active=1 components=22
+24377.700 CSV rows=61 active=1
+24377.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24400.100 REGISTER part=62 name=Lathe Comp 1 owner=Conveyor
+24437.800 HEARTBEAT records=62 active=2 components=23
+24437.800 CSV rows=62 active=2
+24437.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24497.900 HEARTBEAT records=62 active=2 components=23
+24497.900 CSV rows=62 active=2
+24497.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24558.000 HEARTBEAT records=62 active=2 components=23
+24558.000 CSV rows=62 active=2
+24558.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24618.100 HEARTBEAT records=62 active=2 components=23
+24618.100 CSV rows=62 active=2
+24618.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24655.700 COMPLETE_OUTPUT part=61
+24678.200 HEARTBEAT records=62 active=1 components=22
+24678.200 CSV rows=62 active=1
+24678.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24738.300 HEARTBEAT records=62 active=1 components=22
+24738.300 CSV rows=62 active=1
+24738.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24798.400 HEARTBEAT records=62 active=1 components=22
+24798.400 CSV rows=62 active=1
+24798.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24800.100 REGISTER part=63 name=Lathe Comp 1 owner=Conveyor
+24858.500 HEARTBEAT records=63 active=2 components=23
+24858.500 CSV rows=63 active=2
+24858.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24918.600 HEARTBEAT records=63 active=2 components=23
+24918.600 CSV rows=63 active=2
+24918.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+24978.700 HEARTBEAT records=63 active=2 components=23
+24978.700 CSV rows=63 active=2
+24978.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25038.800 HEARTBEAT records=63 active=2 components=23
+25038.800 CSV rows=63 active=2
+25038.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25098.900 HEARTBEAT records=63 active=2 components=23
+25098.900 CSV rows=63 active=2
+25098.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25135.900 COMPLETE_OUTPUT part=62
+25159.000 HEARTBEAT records=63 active=1 components=22
+25159.000 CSV rows=63 active=1
+25159.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25200.100 REGISTER part=64 name=Lathe Comp 1 owner=Conveyor
+25219.100 HEARTBEAT records=64 active=2 components=23
+25219.100 CSV rows=64 active=2
+25219.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25279.200 HEARTBEAT records=64 active=2 components=23
+25279.200 CSV rows=64 active=2
+25279.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25339.300 HEARTBEAT records=64 active=2 components=23
+25339.300 CSV rows=64 active=2
+25339.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25399.400 HEARTBEAT records=64 active=2 components=23
+25399.400 CSV rows=64 active=2
+25399.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25459.500 HEARTBEAT records=64 active=2 components=23
+25459.500 CSV rows=64 active=2
+25459.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25519.600 HEARTBEAT records=64 active=2 components=23
+25519.600 CSV rows=64 active=2
+25519.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25579.700 HEARTBEAT records=64 active=2 components=23
+25579.700 CSV rows=64 active=2
+25579.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25581.500 COMPLETE_OUTPUT part=63
+25600.100 REGISTER part=65 name=Lathe Comp 1 owner=Conveyor
+25639.800 HEARTBEAT records=65 active=2 components=23
+25639.800 CSV rows=65 active=2
+25639.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25699.900 HEARTBEAT records=65 active=2 components=23
+25699.900 CSV rows=65 active=2
+25699.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25760.000 HEARTBEAT records=65 active=2 components=23
+25760.000 CSV rows=65 active=2
+25760.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25820.100 HEARTBEAT records=65 active=2 components=23
+25820.100 CSV rows=65 active=2
+25820.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25880.200 HEARTBEAT records=65 active=2 components=23
+25880.200 CSV rows=65 active=2
+25880.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+25899.000 COMPLETE_OUTPUT part=64
+25940.300 HEARTBEAT records=65 active=1 components=22
+25940.300 CSV rows=65 active=1
+25940.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26000.100 REGISTER part=66 name=Lathe Comp 1 owner=Conveyor
+26000.400 HEARTBEAT records=66 active=2 components=23
+26000.400 CSV rows=66 active=2
+26000.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26060.500 HEARTBEAT records=66 active=2 components=23
+26060.500 CSV rows=66 active=2
+26060.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26120.600 HEARTBEAT records=66 active=2 components=23
+26120.600 CSV rows=66 active=2
+26120.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26180.700 HEARTBEAT records=66 active=2 components=23
+26180.700 CSV rows=66 active=2
+26180.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26220.900 COMPLETE_OUTPUT part=65
+26240.800 HEARTBEAT records=66 active=1 components=22
+26240.800 CSV rows=66 active=1
+26240.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26300.900 HEARTBEAT records=66 active=1 components=22
+26300.900 CSV rows=66 active=1
+26300.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26361.000 HEARTBEAT records=66 active=1 components=22
+26361.000 CSV rows=66 active=1
+26361.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26400.100 REGISTER part=67 name=Lathe Comp 1 owner=Conveyor
+26421.100 HEARTBEAT records=67 active=2 components=23
+26421.100 CSV rows=67 active=2
+26421.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26481.200 HEARTBEAT records=67 active=2 components=23
+26481.200 CSV rows=67 active=2
+26481.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26541.300 HEARTBEAT records=67 active=2 components=23
+26541.300 CSV rows=67 active=2
+26541.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26601.400 HEARTBEAT records=67 active=2 components=23
+26601.400 CSV rows=67 active=2
+26601.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26661.500 HEARTBEAT records=67 active=2 components=23
+26661.500 CSV rows=67 active=2
+26661.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26721.600 HEARTBEAT records=67 active=2 components=23
+26721.600 CSV rows=67 active=2
+26721.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26765.600 COMPLETE_OUTPUT part=66
+26781.700 HEARTBEAT records=67 active=1 components=22
+26781.700 CSV rows=67 active=1
+26781.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26800.100 REGISTER part=68 name=Lathe Comp 1 owner=Conveyor
+26841.800 HEARTBEAT records=68 active=2 components=23
+26841.800 CSV rows=68 active=2
+26841.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26901.900 HEARTBEAT records=68 active=2 components=23
+26901.900 CSV rows=68 active=2
+26901.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+26962.000 HEARTBEAT records=68 active=2 components=23
+26962.000 CSV rows=68 active=2
+26962.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27022.100 HEARTBEAT records=68 active=2 components=23
+27022.100 CSV rows=68 active=2
+27022.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27082.200 HEARTBEAT records=68 active=2 components=23
+27082.200 CSV rows=68 active=2
+27082.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27142.300 HEARTBEAT records=68 active=2 components=23
+27142.300 CSV rows=68 active=2
+27142.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27147.300 COMPLETE_OUTPUT part=67
+27200.100 REGISTER part=69 name=Lathe Comp 1 owner=Conveyor
+27202.400 HEARTBEAT records=69 active=2 components=23
+27202.400 CSV rows=69 active=2
+27202.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27262.500 HEARTBEAT records=69 active=2 components=23
+27262.500 CSV rows=69 active=2
+27262.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27322.600 HEARTBEAT records=69 active=2 components=23
+27322.600 CSV rows=69 active=2
+27322.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27382.700 HEARTBEAT records=69 active=2 components=23
+27382.700 CSV rows=69 active=2
+27382.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27442.800 HEARTBEAT records=69 active=2 components=23
+27442.800 CSV rows=69 active=2
+27442.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27453.400 COMPLETE_OUTPUT part=68
+27502.900 HEARTBEAT records=69 active=1 components=22
+27502.900 CSV rows=69 active=1
+27502.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27563.000 HEARTBEAT records=69 active=1 components=22
+27563.000 CSV rows=69 active=1
+27563.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27600.100 REGISTER part=70 name=Lathe Comp 1 owner=Conveyor
+27623.100 HEARTBEAT records=70 active=2 components=23
+27623.100 CSV rows=70 active=2
+27623.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27683.200 HEARTBEAT records=70 active=2 components=23
+27683.200 CSV rows=70 active=2
+27683.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27743.300 HEARTBEAT records=70 active=2 components=23
+27743.300 CSV rows=70 active=2
+27743.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27803.400 HEARTBEAT records=70 active=2 components=23
+27803.400 CSV rows=70 active=2
+27803.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27821.900 COMPLETE_OUTPUT part=69
+27863.500 HEARTBEAT records=70 active=1 components=22
+27863.500 CSV rows=70 active=1
+27863.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27923.600 HEARTBEAT records=70 active=1 components=22
+27923.600 CSV rows=70 active=1
+27923.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+27983.700 HEARTBEAT records=70 active=1 components=22
+27983.700 CSV rows=70 active=1
+27983.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28000.100 REGISTER part=71 name=Lathe Comp 1 owner=Conveyor
+28043.800 HEARTBEAT records=71 active=2 components=23
+28043.800 CSV rows=71 active=2
+28043.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28103.900 HEARTBEAT records=71 active=2 components=23
+28103.900 CSV rows=71 active=2
+28103.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28164.000 HEARTBEAT records=71 active=2 components=23
+28164.000 CSV rows=71 active=2
+28164.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28224.100 HEARTBEAT records=71 active=2 components=23
+28224.100 CSV rows=71 active=2
+28224.100 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28284.200 HEARTBEAT records=71 active=2 components=23
+28284.200 CSV rows=71 active=2
+28284.200 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28344.300 HEARTBEAT records=71 active=2 components=23
+28344.300 CSV rows=71 active=2
+28344.300 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28400.100 REGISTER part=72 name=Lathe Comp 1 owner=Conveyor
+28404.400 HEARTBEAT records=72 active=3 components=24
+28404.400 CSV rows=72 active=3
+28404.400 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28464.500 HEARTBEAT records=72 active=3 components=24
+28464.500 CSV rows=72 active=3
+28464.500 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28506.600 COMPLETE_OUTPUT part=70
+28524.600 HEARTBEAT records=72 active=2 components=23
+28524.600 CSV rows=72 active=2
+28524.600 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28584.700 HEARTBEAT records=72 active=2 components=23
+28584.700 CSV rows=72 active=2
+28584.700 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28599.300 COMPLETE_OUTPUT part=71
+28644.800 HEARTBEAT records=72 active=1 components=22
+28644.800 CSV rows=72 active=1
+28644.800 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28704.900 HEARTBEAT records=72 active=1 components=22
+28704.900 CSV rows=72 active=1
+28704.900 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28765.000 HEARTBEAT records=72 active=1 components=22
+28765.000 CSV rows=72 active=1
+28765.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+
+28800.000 CSV rows=72 active=1
+28800.000 RESOURCE_EXPORT_ERROR Traceback (most recent call last):
+  File "Feeder Process::PropertyHandling", line 481, in lr7_write
+NameError: Attribute or method 'PartsExited' not found.
+

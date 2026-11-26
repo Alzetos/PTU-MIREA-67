@@ -1,0 +1,10 @@
+.MODEL IRFL9014 PMOS (
++ LEVEL=1
++ VTO=-13.30
++ KP=1.71
++ LAMBDA=0
++ RD=0
++ RS=0
++ CGSO=150p
++ CGDO=30p
+)

@@ -1,0 +1,272 @@
+0.000 START version=5 components=22
+0.000 CSV rows=0 active=0
+0.000 RUN loop entered
+0.100 REGISTER part=1 name=Lathe Comp 1 owner=Conveyor
+50.000 REGISTER part=2 name=Lathe Comp 1 owner=Conveyor
+59.000 HEARTBEAT records=2 active=2 components=24
+59.000 CSV rows=2 active=2
+100.100 REGISTER part=3 name=Lathe Comp 1 owner=Conveyor
+119.100 HEARTBEAT records=3 active=3 components=25
+119.100 CSV rows=3 active=3
+150.100 REGISTER part=4 name=Lathe Comp 1 owner=Conveyor
+179.200 HEARTBEAT records=4 active=4 components=26
+179.200 CSV rows=4 active=4
+188.000 COMPLETE_OUTPUT part=1
+200.100 REGISTER part=5 name=Lathe Comp 1 owner=Conveyor
+239.300 HEARTBEAT records=5 active=4 components=26
+239.300 CSV rows=5 active=4
+250.100 REGISTER part=6 name=Lathe Comp 1 owner=Conveyor
+299.300 HEARTBEAT records=6 active=5 components=27
+299.300 CSV rows=6 active=5
+300.100 REGISTER part=7 name=Lathe Comp 1 owner=Feeder Process
+302.400 COMPLETE_OUTPUT part=2
+350.000 REGISTER part=8 name=Lathe Comp 1 owner=Feeder Process
+359.300 HEARTBEAT records=8 active=6 components=28
+359.300 CSV rows=8 active=6
+389.600 COMPLETE_OUTPUT part=3
+416.000 REGISTER part=9 name=Lathe Comp 1 owner=Feeder Process
+419.300 HEARTBEAT records=9 active=6 components=28
+419.300 CSV rows=9 active=6
+476.100 COMPLETE_OUTPUT part=4
+479.300 HEARTBEAT records=9 active=5 components=27
+479.300 CSV rows=9 active=5
+502.500 REGISTER part=10 name=Lathe Comp 1 owner=Feeder Process
+539.300 HEARTBEAT records=10 active=6 components=28
+539.300 CSV rows=10 active=6
+562.500 COMPLETE_OUTPUT part=5
+589.000 REGISTER part=11 name=Lathe Comp 1 owner=Feeder Process
+599.300 HEARTBEAT records=11 active=6 components=28
+599.300 CSV rows=11 active=6
+648.900 COMPLETE_OUTPUT part=6
+659.300 HEARTBEAT records=11 active=5 components=27
+659.300 CSV rows=11 active=5
+675.300 REGISTER part=12 name=Lathe Comp 1 owner=Feeder Process
+719.300 HEARTBEAT records=12 active=6 components=28
+719.300 CSV rows=12 active=6
+735.300 COMPLETE_OUTPUT part=7
+761.800 REGISTER part=13 name=Lathe Comp 1 owner=Feeder Process
+779.300 HEARTBEAT records=13 active=6 components=28
+779.300 CSV rows=13 active=6
+829.500 COMPLETE_OUTPUT part=8
+839.300 HEARTBEAT records=13 active=5 components=27
+839.300 CSV rows=13 active=5
+856.000 REGISTER part=14 name=Lathe Comp 1 owner=Feeder Process
+899.300 HEARTBEAT records=14 active=6 components=28
+899.300 CSV rows=14 active=6
+915.900 COMPLETE_OUTPUT part=9
+942.300 REGISTER part=15 name=Lathe Comp 1 owner=Feeder Process
+959.300 HEARTBEAT records=15 active=6 components=28
+959.300 CSV rows=15 active=6
+1013.000 COMPLETE_OUTPUT part=10
+1019.300 HEARTBEAT records=15 active=5 components=27
+1019.300 CSV rows=15 active=5
+1039.500 REGISTER part=16 name=Lathe Comp 1 owner=Feeder Process
+1079.400 HEARTBEAT records=16 active=6 components=28
+1079.400 CSV rows=16 active=6
+1099.500 COMPLETE_OUTPUT part=11
+1125.800 REGISTER part=17 name=Lathe Comp 1 owner=Feeder Process
+1139.500 HEARTBEAT records=17 active=6 components=28
+1139.500 CSV rows=17 active=6
+1185.900 COMPLETE_OUTPUT part=12
+1199.600 HEARTBEAT records=17 active=5 components=27
+1199.600 CSV rows=17 active=5
+1212.300 REGISTER part=18 name=Lathe Comp 1 owner=Feeder Process
+1259.700 HEARTBEAT records=18 active=6 components=28
+1259.700 CSV rows=18 active=6
+1272.300 COMPLETE_OUTPUT part=13
+1298.800 REGISTER part=19 name=Lathe Comp 1 owner=Feeder Process
+1319.800 HEARTBEAT records=19 active=6 components=28
+1319.800 CSV rows=19 active=6
+1358.700 COMPLETE_OUTPUT part=14
+1379.900 HEARTBEAT records=19 active=5 components=27
+1379.900 CSV rows=19 active=5
+1385.100 REGISTER part=20 name=Lathe Comp 1 owner=Feeder Process
+1440.000 HEARTBEAT records=20 active=6 components=28
+1440.000 CSV rows=20 active=6
+1459.700 COMPLETE_OUTPUT part=15
+1486.100 REGISTER part=21 name=Lathe Comp 1 owner=Feeder Process
+1500.100 HEARTBEAT records=21 active=6 components=28
+1500.100 CSV rows=21 active=6
+1546.100 COMPLETE_OUTPUT part=16
+1560.200 HEARTBEAT records=21 active=5 components=27
+1560.200 CSV rows=21 active=5
+1572.600 REGISTER part=22 name=Lathe Comp 1 owner=Feeder Process
+1620.300 HEARTBEAT records=22 active=6 components=28
+1620.300 CSV rows=22 active=6
+1634.000 COMPLETE_OUTPUT part=17
+1660.600 REGISTER part=23 name=Lathe Comp 1 owner=Feeder Process
+1680.400 HEARTBEAT records=23 active=6 components=28
+1680.400 CSV rows=23 active=6
+1720.400 COMPLETE_OUTPUT part=18
+1740.500 HEARTBEAT records=23 active=5 components=27
+1740.500 CSV rows=23 active=5
+1746.800 REGISTER part=24 name=Lathe Comp 1 owner=Feeder Process
+1800.600 HEARTBEAT records=24 active=6 components=28
+1800.600 CSV rows=24 active=6
+1806.800 COMPLETE_OUTPUT part=19
+1833.300 REGISTER part=25 name=Lathe Comp 1 owner=Feeder Process
+1860.700 HEARTBEAT records=25 active=6 components=28
+1860.700 CSV rows=25 active=6
+1901.600 COMPLETE_OUTPUT part=20
+1920.800 HEARTBEAT records=25 active=5 components=27
+1920.800 CSV rows=25 active=5
+1928.100 REGISTER part=26 name=Lathe Comp 1 owner=Feeder Process
+1980.900 HEARTBEAT records=26 active=6 components=28
+1980.900 CSV rows=26 active=6
+1988.000 COMPLETE_OUTPUT part=21
+2014.600 REGISTER part=27 name=Lathe Comp 1 owner=Feeder Process
+2041.000 HEARTBEAT records=27 active=6 components=28
+2041.000 CSV rows=27 active=6
+2074.400 COMPLETE_OUTPUT part=22
+2100.800 REGISTER part=28 name=Lathe Comp 1 owner=Feeder Process
+2101.100 HEARTBEAT records=28 active=6 components=28
+2101.100 CSV rows=28 active=6
+2160.800 COMPLETE_OUTPUT part=23
+2161.200 HEARTBEAT records=28 active=5 components=28
+2161.200 CSV rows=28 active=5
+2187.300 REGISTER part=29 name=Lathe Comp 1 owner=Feeder Process
+2221.300 HEARTBEAT records=29 active=6 components=28
+2221.300 CSV rows=29 active=6
+2248.500 COMPLETE_OUTPUT part=24
+2275.100 REGISTER part=30 name=Lathe Comp 1 owner=Feeder Process
+2281.400 HEARTBEAT records=30 active=6 components=28
+2281.400 CSV rows=30 active=6
+2334.900 COMPLETE_OUTPUT part=25
+2341.500 HEARTBEAT records=30 active=5 components=27
+2341.500 CSV rows=30 active=5
+2361.300 REGISTER part=31 name=Lathe Comp 1 owner=Feeder Process
+2401.600 HEARTBEAT records=31 active=6 components=28
+2401.600 CSV rows=31 active=6
+2421.300 COMPLETE_OUTPUT part=26
+2447.800 REGISTER part=32 name=Lathe Comp 1 owner=Feeder Process
+2461.700 HEARTBEAT records=32 active=6 components=28
+2461.700 CSV rows=32 active=6
+2520.300 COMPLETE_OUTPUT part=27
+2521.800 HEARTBEAT records=32 active=5 components=27
+2521.800 CSV rows=32 active=5
+2546.800 REGISTER part=33 name=Lathe Comp 1 owner=Feeder Process
+2581.900 HEARTBEAT records=33 active=6 components=28
+2581.900 CSV rows=33 active=6
+2606.700 COMPLETE_OUTPUT part=28
+2633.300 REGISTER part=34 name=Lathe Comp 1 owner=Feeder Process
+2642.000 HEARTBEAT records=34 active=6 components=28
+2642.000 CSV rows=34 active=6
+2693.100 COMPLETE_OUTPUT part=29
+2702.100 HEARTBEAT records=34 active=5 components=27
+2702.100 CSV rows=34 active=5
+2719.600 REGISTER part=35 name=Lathe Comp 1 owner=Feeder Process
+2762.200 HEARTBEAT records=35 active=6 components=28
+2762.200 CSV rows=35 active=6
+2779.500 COMPLETE_OUTPUT part=30
+2806.100 REGISTER part=36 name=Lathe Comp 1 owner=Feeder Process
+2822.300 HEARTBEAT records=36 active=6 components=28
+2822.300 CSV rows=36 active=6
+2865.900 COMPLETE_OUTPUT part=31
+2882.400 HEARTBEAT records=36 active=5 components=27
+2882.400 CSV rows=36 active=5
+2892.300 REGISTER part=37 name=Lathe Comp 1 owner=Feeder Process
+2942.500 HEARTBEAT records=37 active=6 components=28
+2942.500 CSV rows=37 active=6
+2952.400 COMPLETE_OUTPUT part=32
+2978.800 REGISTER part=38 name=Lathe Comp 1 owner=Feeder Process
+3002.600 HEARTBEAT records=38 active=6 components=28
+3002.600 CSV rows=38 active=6
+3038.800 COMPLETE_OUTPUT part=33
+3062.700 HEARTBEAT records=38 active=5 components=27
+3062.700 CSV rows=38 active=5
+3065.300 REGISTER part=39 name=Lathe Comp 1 owner=Feeder Process
+3122.800 HEARTBEAT records=39 active=6 components=28
+3122.800 CSV rows=39 active=6
+3130.600 COMPLETE_OUTPUT part=34
+3157.100 REGISTER part=40 name=Lathe Comp 1 owner=Feeder Process
+3182.900 HEARTBEAT records=40 active=6 components=28
+3182.900 CSV rows=40 active=6
+3217.000 COMPLETE_OUTPUT part=35
+3243.000 HEARTBEAT records=40 active=5 components=27
+3243.000 CSV rows=40 active=5
+3243.600 REGISTER part=41 name=Lathe Comp 1 owner=Feeder Process
+3303.100 HEARTBEAT records=41 active=6 components=28
+3303.100 CSV rows=41 active=6
+3303.400 COMPLETE_OUTPUT part=36
+3329.800 REGISTER part=42 name=Lathe Comp 1 owner=Feeder Process
+3363.200 HEARTBEAT records=42 active=6 components=28
+3363.200 CSV rows=42 active=6
+3389.900 COMPLETE_OUTPUT part=37
+3416.300 REGISTER part=43 name=Lathe Comp 1 owner=Feeder Process
+3423.300 HEARTBEAT records=43 active=6 components=28
+3423.300 CSV rows=43 active=6
+3483.400 HEARTBEAT records=43 active=6 components=28
+3483.400 CSV rows=43 active=6
+3485.500 COMPLETE_OUTPUT part=38
+3512.100 REGISTER part=44 name=Lathe Comp 1 owner=Feeder Process
+3543.500 HEARTBEAT records=44 active=6 components=28
+3543.500 CSV rows=44 active=6
+3571.900 COMPLETE_OUTPUT part=39
+3598.300 REGISTER part=45 name=Lathe Comp 1 owner=Feeder Process
+3603.600 HEARTBEAT records=45 active=6 components=28
+3603.600 CSV rows=45 active=6
+3658.300 COMPLETE_OUTPUT part=40
+3663.700 HEARTBEAT records=45 active=5 components=27
+3663.700 CSV rows=45 active=5
+3684.800 REGISTER part=46 name=Lathe Comp 1 owner=Feeder Process
+3723.800 HEARTBEAT records=46 active=6 components=28
+3723.800 CSV rows=46 active=6
+3744.700 COMPLETE_OUTPUT part=41
+3771.300 REGISTER part=47 name=Lathe Comp 1 owner=Feeder Process
+3783.900 HEARTBEAT records=47 active=6 components=28
+3783.900 CSV rows=47 active=6
+3835.200 COMPLETE_OUTPUT part=42
+3844.000 HEARTBEAT records=47 active=5 components=27
+3844.000 CSV rows=47 active=5
+3861.800 REGISTER part=48 name=Lathe Comp 1 owner=Feeder Process
+3904.100 HEARTBEAT records=48 active=6 components=28
+3904.100 CSV rows=48 active=6
+3950.200 COMPLETE_OUTPUT part=43
+3964.200 HEARTBEAT records=48 active=5 components=27
+3964.200 CSV rows=48 active=5
+3978.100 REGISTER part=49 name=Lathe Comp 1 owner=Feeder Process
+4005.400 COMPLETE_OUTPUT part=44
+4024.300 HEARTBEAT records=49 active=5 components=27
+4024.300 CSV rows=49 active=5
+4042.300 REGISTER part=50 name=Lathe Comp 1 owner=Feeder Process
+4084.400 HEARTBEAT records=50 active=6 components=28
+4084.400 CSV rows=50 active=6
+4127.600 REGISTER part=51 name=Lathe Comp 1 owner=Feeder Process
+4144.400 HEARTBEAT records=51 active=7 components=29
+4144.400 CSV rows=51 active=7
+4154.900 COMPLETE_OUTPUT part=45
+4204.400 HEARTBEAT records=51 active=6 components=28
+4204.400 CSV rows=51 active=6
+4214.600 REGISTER part=52 name=Lathe Comp 1 owner=Feeder Process
+4241.700 COMPLETE_OUTPUT part=46
+4264.400 HEARTBEAT records=52 active=6 components=28
+4264.400 CSV rows=52 active=6
+4301.100 REGISTER part=53 name=Lathe Comp 1 owner=Feeder Process
+4324.400 HEARTBEAT records=53 active=7 components=29
+4324.400 CSV rows=53 active=7
+4328.300 COMPLETE_OUTPUT part=47
+4384.400 HEARTBEAT records=53 active=6 components=28
+4384.400 CSV rows=53 active=6
+4387.600 REGISTER part=54 name=Lathe Comp 1 owner=Feeder Process
+4414.900 COMPLETE_OUTPUT part=48
+4444.400 HEARTBEAT records=54 active=6 components=28
+4444.400 CSV rows=54 active=6
+4474.300 REGISTER part=55 name=Lathe Comp 1 owner=Feeder Process
+4501.500 COMPLETE_OUTPUT part=49
+4504.400 HEARTBEAT records=55 active=6 components=28
+4504.400 CSV rows=55 active=6
+4560.800 REGISTER part=56 name=Lathe Comp 1 owner=Feeder Process
+4564.400 HEARTBEAT records=56 active=7 components=29
+4564.400 CSV rows=56 active=7
+4588.000 COMPLETE_OUTPUT part=50
+4624.400 HEARTBEAT records=56 active=6 components=28
+4624.400 CSV rows=56 active=6
+4647.300 REGISTER part=57 name=Lathe Comp 1 owner=Feeder Process
+4674.600 COMPLETE_OUTPUT part=51
+4684.400 HEARTBEAT records=57 active=6 components=28
+4684.400 CSV rows=57 active=6
+4734.100 REGISTER part=58 name=Lathe Comp 1 owner=Feeder Process
+4744.400 HEARTBEAT records=58 active=7 components=29
+4744.400 CSV rows=58 active=7
+4761.200 COMPLETE_OUTPUT part=52
+4800.000 CSV rows=58 active=6
